@@ -1,0 +1,214 @@
+{
+  "dia": "2026-11-30",
+  "palavra": "CEBOLINHA",
+  "especie": "Allium fistulosum",
+  "nome": "Cebolinha",
+  "tema": null,
+  "serie": "3 erros",
+  "gancho": "3 erros que fazem a cebolinha do vaso não vingar, e dois gestos simples para acertar.",
+  "resumo": "Três erros comuns com a cebolinha (rega, vaso sem furo, pouca luz) e dois gestos simples: o teste do dedo e o corte com tesoura.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Cebolinha",
+      "linha1": "3 erros que fazem",
+      "linha2": "a cebolinha",
+      "linha3": "não vingar",
+      "destaque": "no vaso"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Regar todo dia",
+      "linha2": "só um",
+      "destaque": "pouquinho",
+      "texto": "Isso confunde a planta. O excesso de água encharca a terra e pode apodrecer as raízes.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Vaso bonito",
+      "linha2": "sem",
+      "destaque": "furo",
+      "texto": "Vaso decorativo sem furo serve só como capa. A cebolinha precisa de furos embaixo.",
+      "nota": "Quase todo mundo começa assim."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Deixar na pia",
+      "linha2": "da cozinha",
+      "destaque": "sem luz",
+      "texto": "Lugar com pouca luz não serve. Procure o canto mais iluminado da casa.",
+      "nota": "Um gesto pequeno resolve."
+    },
+    {
+      "linha1": "Enfie o dedo",
+      "linha2": "na terra e",
+      "destaque": "confira",
+      "texto": "Seca a 2 cm de fundura? Hora de regar. Dedo sujo de terra? Espere mais um ou dois dias.",
+      "dica": "Esqueça o calendário: quem manda é a terra."
+    },
+    {
+      "linha1": "Colha com",
+      "linha2": "uma tesoura",
+      "destaque": "afiada",
+      "texto": "Corte as folhas perto da base e deixe cerca de 3 a 4 centímetros acima da terra.",
+      "dica": "Assim a cebolinha rebrota e você colhe de novo."
+    },
+    {
+      "tarja": "Cuidado",
+      "linha1": "Arrancar a",
+      "linha2": "cebolinha com",
+      "destaque": "a mão",
+      "texto": "Puxar a raiz mata a planta. Use tesoura e corte rente à base, sem machucar.",
+      "nota": "Tesoura é o melhor amigo dela."
+    },
+    {
+      "texto": "Cuide com calma e ela devolve em folhas verdes. Salve este post para a próxima colheita.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Regar todo dia só um pouquinho confunde a planta. A rega deve manter a terra úmida sem encharcar, porque encharcar pode apodrecer as raízes.",
+      "pagina": 10,
+      "trecho": "evitando o encharcamento que pode causar o apodrecimento das raízes",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 10"
+    },
+    {
+      "texto": "Vaso decorativo sem furo serve só como capa. A cebolinha precisa de um recipiente com furos embaixo.",
+      "pagina": 10,
+      "trecho": "Vasos decorativos sem furo servem apenas como capa.",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 10"
+    },
+    {
+      "texto": "Lugar com pouca luz, como a pia da cozinha, não serve para a cebolinha. Ela precisa do local mais iluminado da casa.",
+      "pagina": 10,
+      "trecho": "Locais com pouca luz, como pias de cozinha, não são adequados",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 10"
+    },
+    {
+      "texto": "Teste do dedo: enfie o dedo na terra. Se estiver seca a 2 cm de fundura, é hora de regar.",
+      "pagina": 6,
+      "trecho": "se estiver seca a uma profundidade de 2 cm, é hora de regar",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 6"
+    },
+    {
+      "texto": "Se o dedo sair sujo de terra, o vaso ainda está úmido. Espere mais um ou dois dias.",
+      "pagina": 6,
+      "trecho": "é indicativo de que o vaso ainda está úmido - espere mais um ou dois dias",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 6"
+    },
+    {
+      "texto": "Arrancar a cebolinha com a mão, puxando a raiz, mata a planta.",
+      "pagina": 10,
+      "trecho": "Arrancar a cebolinha com a mão, puxando a raiz, mata a planta",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 10"
+    },
+    {
+      "texto": "Deixe cerca de 3 a 4 centímetros da base acima da terra. Essa parte é importante para ela rebrotar com vigor.",
+      "pagina": 14,
+      "trecho": "Sempre deixe cerca de 3 a 4 centímetros da base da planta intactos acima do solo",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 14"
+    },
+    {
+      "texto": "Use uma tesoura afiada e corte as folhas perto da base, sem machucar a planta.",
+      "pagina": 10,
+      "trecho": "Use uma tesoura afiada e corte as folhas próximas à base, evitando danificar a planta",
+      "fonte": "Cebolinha Infinita: Adeus Mercado, p. 10"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fontes": [
+    "Cebolinha Infinita: Adeus Mercado, p. 10",
+    "Cebolinha Infinita: Adeus Mercado, p. 6",
+    "Cebolinha Infinita: Adeus Mercado, p. 14"
+  ],
+  "materia": {
+    "slug": "cebolinha-3-erros-que-fazem-ela-nao-vingar",
+    "titulo": "Cebolinha: 3 erros que a fazem não vingar",
+    "descricao": "Sua cebolinha não vinga no vaso? Veja os erros mais comuns de rega, vaso e luz, o teste do dedo e o jeito certo de colher sem matar a planta, com calma.",
+    "introducao": "Se a sua cebolinha murchou, amarelou ou sumiu do vaso, calma. Isso acontece com muita gente, e quase sempre tem um motivo simples por trás. O ebook do André sobre cebolinha lembra que o objetivo aqui não é dar bronca, é trazer luz. Neste texto, a gente conversa sobre três erros comuns, que são a rega, o vaso e o lugar, e sobre dois gestos fáceis que ajudam a acertar: o teste do dedo e o corte da colheita. Tudo com calma, sem culpa e sem receita complicada. Se você já errou, tudo bem. Agora você sabe o que mudar.",
+    "secoes": [
+      {
+        "titulo": "Regar todo dia só um pouquinho funciona?",
+        "paragrafos": [
+          "Parece cuidado de quem ama: um golinho de água todos os dias, para a plantinha nunca ficar com sede. Só que, segundo o livro, esse hábito confunde a planta. A rega deve manter a terra úmida, mas sem encharcar, porque o encharcamento pode causar o apodrecimento das raízes.",
+          "O livro sugere que é melhor regar bem de vez em quando do que dar golinhos todos os dias. Ele não traz um número fixo para essa conta, e isso é de propósito: quem decide a hora é a terra, não o calendário. Por isso, vale aprender o teste do dedo, que a gente vê logo adiante."
+        ],
+        "fatosUsados": [
+          0
+        ]
+      },
+      {
+        "titulo": "Posso usar um vaso bonito sem furo?",
+        "paragrafos": [
+          "Aquele vaso decorativo lindo, sem furo embaixo, é tentador. Mas o livro é claro: vaso decorativo sem furo serve apenas como capa. Para plantar a cebolinha, o recipiente precisa ter furos embaixo, para a água que sobra ter por onde sair.",
+          "Sem furo, a água fica parada no fundo, e a raiz sofre. Se você não quer abrir mão do vaso bonito, use ele como capa e deixe a cebolinha dentro de um vaso de plástico com furos. Na hora de regar, tire o vasinho de dentro, regue na pia, deixe escorrer bem e devolva ao lugar."
+        ],
+        "fatosUsados": [
+          1
+        ]
+      },
+      {
+        "titulo": "Qual é o melhor lugar da casa para ela?",
+        "paragrafos": [
+          "Cebolinha gosta de luz. O livro avisa que locais com pouca luz, como pias de cozinha, não são adequados. Muita gente deixa a cebolinha ali por ser perto de onde ela será usada, mas a planta sofre com a falta de claridade.",
+          "A dica do ebook é encontrar o local mais iluminado da sua casa, como a varanda ou uma janela que pega sol da manhã. Se você notar a cebolinha esticada e pálida, é sinal de que ela está pedindo mais luz. Mudar o vaso de lugar já pode fazer muita diferença."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "Como saber a hora de regar com o teste do dedo?",
+        "paragrafos": [
+          "O teste do dedo é simples e não custa nada. Enfie o dedo na terra. Se ela estiver seca a 2 cm de profundidade, é hora de regar. Se o dedo sair sujo de terra, o vaso ainda está úmido, e o livro orienta esperar mais um ou dois dias.",
+          "Com o tempo, você passa a conhecer o ritmo da sua cebolinha. Na dúvida, espere. Esperar um dia a mais costuma fazer menos mal do que regar por ansiedade."
+        ],
+        "fatosUsados": [
+          3,
+          4
+        ]
+      },
+      {
+        "titulo": "Como colher sem matar a planta?",
+        "paragrafos": [
+          "Aqui mora um erro que pega muita gente de surpresa. Arrancar a cebolinha com a mão, puxando a raiz, mata a planta. Em vez disso, use uma tesoura afiada e corte as folhas próximas à base, evitando danificar a planta.",
+          "O livro também pede para deixar cerca de 3 a 4 centímetros da base acima da terra. Essa parte que fica é a que ajuda a cebolinha a rebrotar com vigor. Assim, você colhe o tempero fresquinho e a planta continua aí, pronta para dar mais folhas."
+        ],
+        "fatosUsados": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar a cebolinha?",
+        "resposta": "Neste trecho do livro não há um número fixo para a rega. A orientação é fazer o teste do dedo: se a terra estiver seca a 2 cm de profundidade, é hora de regar. Se o dedo sair sujo, espere mais um ou dois dias."
+      },
+      {
+        "pergunta": "Posso deixar a cebolinha na pia da cozinha?",
+        "resposta": "O livro avisa que locais com pouca luz, como pias de cozinha, não são adequados. Procure o lugar mais iluminado da casa, como a varanda ou uma janela que pega sol da manhã."
+      },
+      {
+        "pergunta": "Qual é o jeito certo de colher a cebolinha?",
+        "resposta": "Use uma tesoura afiada e corte as folhas próximas à base. Evite arrancar com a mão, puxando a raiz, porque isso mata a planta. Deixe cerca de 3 a 4 centímetros da base acima da terra."
+      }
+    ],
+    "conclusao": "Cuidar da cebolinha é mais simples do que parece. Escolha um vaso com furos, deixe a planta no lugar mais iluminado que você tiver, faça o teste do dedo antes de regar e colha com tesoura, sem puxar a raiz. Se você já errou em algum desses pontos, não se culpe: isso é parte de aprender. Salve este texto para a próxima vez que a dúvida bater e conte para quem também sonha em ter tempero fresquinho em casa. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

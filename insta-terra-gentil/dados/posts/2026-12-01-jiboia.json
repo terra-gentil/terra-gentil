@@ -1,0 +1,203 @@
+{
+  "dia": "2026-12-01",
+  "palavra": "JIBOIA",
+  "especie": "Epipremnum aureum",
+  "nome": "Jiboia",
+  "tema": "luz",
+  "serie": "Socorro",
+  "gancho": "Folha amarela ou manchas marrons na jiboia? Pode ser a luz.",
+  "resumo": "Dois sinais de que a luz está errada na jiboia, o lugar ideal e um gesto simples para ajustar.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Luz",
+      "linha1": "Sua jiboia está",
+      "linha2": "pedindo mais",
+      "linha3": "ou menos",
+      "destaque": "luz?"
+    },
+    {
+      "tarja": "Sinal 1",
+      "linha1": "Folha amarelada",
+      "linha2": "e crescimento",
+      "destaque": "parado",
+      "texto": "Folhas amareladas, pequenas ou o crescimento estagnado podem indicar pouca luz.",
+      "nota": "Calma, tem jeito."
+    },
+    {
+      "tarja": "Sinal 2",
+      "linha1": "Manchas marrons",
+      "linha2": "secas e crocantes",
+      "destaque": "nas bordas",
+      "texto": "Isso é forte indício de sol direto em excesso. A folha queimou.",
+      "nota": "Quase todo mundo erra aqui."
+    },
+    {
+      "tarja": "Erro comum",
+      "linha1": "Sol forte do",
+      "linha2": "meio-dia direto",
+      "destaque": "na folha",
+      "texto": "A jiboia não gosta de sol direto forte, e o do meio-dia pode queimar as folhas.",
+      "nota": "Ela é resistente, mas tem limite."
+    },
+    {
+      "linha1": "Observe o lugar",
+      "linha2": "e pergunte:",
+      "destaque": "dá para ler?",
+      "texto": "Fique de olho por algumas horas. A luz é suficiente para ler um livro com conforto ali?",
+      "dica": "Ajuste a posição aos poucos, até achar o ponto ideal."
+    },
+    {
+      "linha1": "Perto da janela,",
+      "linha2": "mas sem",
+      "destaque": "sol direto",
+      "texto": "Luz indireta brilhante é o ambiente perfeito. Vale só o sol da manhã ou do fim da tarde.",
+      "dica": "Gire o vaso de vez em quando para a luz chegar por igual."
+    },
+    {
+      "tarja": "Mito",
+      "linha1": "Pouca luz",
+      "linha2": "mata a",
+      "destaque": "jiboia?",
+      "texto": "Não. Ela tolera a sombra, mas cresce mais devagar. As de folha colorida perdem a cor.",
+      "nota": "Ela aguenta, só fica mais lenta."
+    },
+    {
+      "texto": "Observe com calma e ajuste aos poucos. Salve este post para a hora de mudar o vaso de lugar.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "A jiboia não gosta de sol direto forte, principalmente o do meio-dia, que pode queimar as folhas.",
+      "pagina": 5,
+      "trecho": "A Jiboia NÃO gosta de sol direto forte, especialmente o do meio-dia",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "Folhas amareladas, pequenas ou o crescimento parado podem indicar que falta luz.",
+      "pagina": 5,
+      "trecho": "Folhas amareladas, pequenas ou o crescimento estagnado podem indicar pouca luz",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "Manchas marrons, secas e crocantes nas bordas ou no centro da folha indicam sol direto em excesso.",
+      "pagina": 5,
+      "trecho": "folhas com manchas marrons, secas e crocantes nas bordas ou no centro são fortes indícios de que sua planta está recebendo luz solar direta em excesso",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "Para avaliar a luz de um lugar, observe por algumas horas e pergunte se dá para ler um livro ali com conforto.",
+      "pagina": 5,
+      "trecho": "a intensidade da luz é suficiente para ler um livro confortavelmente",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "O ambiente perfeito é perto de uma janela com muita luz, sem sol direto, ou só com o sol da manhã ou do fim da tarde.",
+      "pagina": 5,
+      "trecho": "É o ambiente perfeito para a Jiboia, especialmente as variegatas que precisam de mais luz",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "Girar a jiboia de vez em quando faz todos os lados receberem luz por igual.",
+      "pagina": 5,
+      "trecho": "Gire sua Jiboia regularmente para que todos os lados recebam luz de forma uniforme",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "Na sombra a jiboia tolera, mas cresce mais devagar, e as de folha colorida perdem a cor.",
+      "pagina": 5,
+      "trecho": "A Jiboia tolera, mas cresce mais lentamente e as variegatas perdem a coloração",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    },
+    {
+      "texto": "Notou algum desses sintomas? Mude a planta de posição aos poucos, até achar o ponto ideal.",
+      "pagina": 5,
+      "trecho": "ajuste a posição da planta gradualmente até encontrar o ponto ideal",
+      "fonte": "Jiboia: A Planta que Perdoa Tudo, p. 5"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fontes": [
+    "Jiboia: A Planta que Perdoa Tudo, p. 5"
+  ],
+  "materia": {
+    "slug": "jiboia-luz-certa-folha-amarela-e-manchas-marrons",
+    "titulo": "Jiboia: a luz certa e os sinais de erro",
+    "descricao": "Folha amarela ou manchas marrons na jiboia? Veja como saber se falta ou sobra luz, onde colocar a planta e como ajustar a posição com calma e sem susto.",
+    "introducao": "Se a sua jiboia anda com folha amarelada ou com manchas marrons, respire. Muitas vezes o problema não é doença nem falta de jeito. É a luz. A jiboia é uma planta tolerante, mas ela também dá sinais quando o lugar não está bom. Neste texto, a gente conversa sobre como ler esses sinais, onde colocar a planta e o que fazer sem pressa. Tudo com base no ebook da jiboia do André, sem receita complicada e sem culpa. Quem já perdeu planta sabe como dói, e é por isso que vale ir devagar, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Será que falta luz? Os sinais de pouca claridade",
+        "paragrafos": [
+          "Quando a jiboia está num canto muito escuro, ela costuma avisar. O livro diz que folhas amareladas, pequenas ou o crescimento parado podem indicar pouca luz. Ou seja, se a planta parou de crescer e as folhas novas vêm miúdas, vale olhar para a claridade do lugar antes de pensar em qualquer outra coisa.",
+          "Na sombra, a jiboia tolera, mas cresce mais devagar. As de folha colorida, as variegatas, ainda perdem a cor. Então não é que ela vai morrer no escuro. É que ela vai ficar mais lenta e menos bonita, e isso a gente resolve mudando de lugar."
+        ],
+        "fatosUsados": [
+          1,
+          6
+        ]
+      },
+      {
+        "titulo": "E se for luz demais? As manchas marrons",
+        "paragrafos": [
+          "O outro lado também acontece. Folhas com manchas marrons, secas e crocantes, nas bordas ou no centro, são fortes indícios de sol direto em excesso. Parece queimadura, e é isso mesmo que costuma ser.",
+          "A jiboia não gosta de sol direto forte, principalmente o do meio-dia, que pode queimar as folhas. Se a sua mora perto de uma janela onde o sol bate em cheio a essa hora, já temos uma boa pista do que está acontecendo. Não é culpa sua. Muita gente coloca a planta na janela achando que ela vai gostar, e quase todo mundo já fez isso."
+        ],
+        "fatosUsados": [
+          0,
+          2
+        ]
+      },
+      {
+        "titulo": "Como descobrir a luz do seu cantinho",
+        "paragrafos": [
+          "Você não precisa de aparelho nenhum. O livro sugere observar o lugar por algumas horas e fazer uma pergunta simples: a luz é suficiente para ler um livro com conforto ali? Vale reparar também se a luz bate direto nas folhas.",
+          "Esse olhar demora um pouco, mas ensina muito. Passe pelo canto em horas diferentes do dia e veja como a claridade muda. Com o tempo, você vai conhecer a sua sala melhor do que qualquer etiqueta de planta."
+        ],
+        "fatosUsados": [
+          3
+        ]
+      },
+      {
+        "titulo": "O lugar ideal e o ajuste com calma",
+        "paragrafos": [
+          "O ambiente perfeito para a jiboia é perto de uma janela com muita luz, mas sem sol direto, ou só com o sol da manhã ou do fim da tarde. É o que o livro chama de luz indireta brilhante, e é onde as variegatas conseguem manter a cor.",
+          "Se notar algum dos sinais que vimos, mude a planta de posição aos poucos, até achar o ponto ideal. Sem pressa e sem drama. Depois, gire o vaso de vez em quando, para todos os lados receberem luz por igual. É um gesto pequeno que ajuda o crescimento a ficar parelho."
+        ],
+        "fatosUsados": [
+          4,
+          5,
+          7
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Folha amarela na jiboia é sempre falta de luz?",
+        "resposta": "Não necessariamente. O livro diz que folhas amareladas, pequenas ou o crescimento parado podem indicar pouca luz. É um sinal para observar, junto com o lugar onde a planta está."
+      },
+      {
+        "pergunta": "Quantas horas de luz a jiboia precisa por dia?",
+        "resposta": "O livro não dá um número de horas. Ele sugere observar o lugar por algumas horas e ver se dá para ler um livro ali com conforto, sem sol direto forte batendo nas folhas."
+      },
+      {
+        "pergunta": "A jiboia aguenta um cantinho mais escuro?",
+        "resposta": "Ela tolera a sombra, mas cresce mais devagar, e as de folha colorida perdem a cor. Se puder, aproxime de uma janela com luz indireta."
+      }
+    ],
+    "conclusao": "Acertar a luz da jiboia é mais observar do que adivinhar. Olhe as folhas, olhe o lugar e ajuste aos poucos, sem pressa. Na dúvida, mude o vaso um pouquinho e espere para ver como ela responde. A planta agradece, e você ganha tranquilidade. Salve este texto para a próxima vez que a dúvida bater e conte para quem também cuida de planta com medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

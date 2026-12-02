@@ -1,0 +1,229 @@
+{
+  "dia": "2026-12-03",
+  "palavra": "GRAMA",
+  "especie": "Zoysia japonica",
+  "nome": "Grama-esmeralda",
+  "tema": "gramado",
+  "serie": "3 erros",
+  "gancho": "Os 3 erros que fazem a grama recém-plantada morrer nos primeiros 30 dias.",
+  "resumo": "Três erros do começo (esquecer de regar, pisar cedo, cortar rente) e dois passos simples para a grama pegar.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Gramado",
+      "linha1": "3 erros que matam",
+      "linha2": "a grama nova",
+      "linha3": "nos primeiros",
+      "destaque": "30 dias"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Esquecer de",
+      "linha2": "regar logo no",
+      "destaque": "começo",
+      "texto": "Três dias de sol forte sem água já podem matar um gramado recém-plantado.",
+      "nota": "Calma, dá para evitar."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Pisar na grama",
+      "linha2": "nova antes da",
+      "destaque": "hora",
+      "texto": "Ela está criando raízes para agarrar o chão. Pisar agora quebra tudo.",
+      "nota": "Quase todo mundo quer testar."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Cortar a grama",
+      "linha2": "muito",
+      "destaque": "baixo",
+      "texto": "Cortando rente, o sol queima a raiz, que ainda é jovem.",
+      "nota": "Sem pressa, ela cresce."
+    },
+    {
+      "linha1": "Regue todo dia",
+      "linha2": "nos primeiros",
+      "destaque": "15 dias",
+      "texto": "Com muito calor, regue de manhã cedo e no fim da tarde.",
+      "dica": "Enfie o dedo na terra: seca é sede, muito barro é água demais."
+    },
+    {
+      "linha1": "Espere para",
+      "linha2": "pisar por",
+      "destaque": "20 a 30 dias",
+      "texto": "No primeiro corte, deixe a grama com uns 3 a 5 cm de altura.",
+      "dica": "Não tenha pressa. Espere a grama crescer bem antes de cortar."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Como saber que",
+      "linha2": "a grama",
+      "destaque": "pegou?",
+      "texto": "Depois de um mês, puxe uma folhinha. Se ela oferecer resistência, pegou.",
+      "nota": "Um mês de cuidado vale a pena."
+    },
+    {
+      "texto": "Com água e paciência, o verde vence o barro. Salve este post para os primeiros 30 dias.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Três dias de sol forte sem água já podem matar um gramado recém-plantado.",
+      "pagina": 10,
+      "trecho": "Esquecer de regar no começo: Três dias de sol forte sem água podem matar um gramado recém-plantado.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 10"
+    },
+    {
+      "texto": "A grama nova ainda não tem raízes fundas, por isso depende totalmente de você.",
+      "pagina": 9,
+      "trecho": "A grama recém-plantada ainda não tem raízes profundas. Ela depende totalmente de você.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 9"
+    },
+    {
+      "texto": "Nos primeiros 15 dias, a rega é diária.",
+      "pagina": 9,
+      "trecho": "Nos primeiros 15 dias, você deve regar todos os dias.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 9"
+    },
+    {
+      "texto": "Com muito calor, regue de manhã cedo e no fim da tarde.",
+      "pagina": 9,
+      "trecho": "Se estiver muito calor, regue de manhã cedo e no final da tarde.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 9"
+    },
+    {
+      "texto": "Teste do dedo: terra seca no dedo é sede, muito barro é água demais e pede menos rega.",
+      "pagina": 9,
+      "trecho": "Se sair seco, a grama está passando sede. Se sair muito barro, diminua um pouco a água.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 9"
+    },
+    {
+      "texto": "Pisar na grama nova quebra as raízes que ela está criando. Evite por pelo menos 20 a 30 dias.",
+      "pagina": 9,
+      "trecho": "Evite pisar por pelo menos 20 a 30 dias.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 9"
+    },
+    {
+      "texto": "No primeiro corte, nunca corte muito baixo: deixe a grama com uns 3 a 5 cm.",
+      "pagina": 10,
+      "trecho": "nunca corte muito baixo. Deixe a grama com uns 3 a 5 cm de altura",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 10"
+    },
+    {
+      "texto": "Cortar rente deixa o sol queimar a raiz, que ainda é jovem.",
+      "pagina": 10,
+      "trecho": "o sol vai queimar a raiz que ainda é jovem",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 10"
+    },
+    {
+      "texto": "Depois de um mês, puxe uma folhinha: se ela oferecer resistência, a grama pegou.",
+      "pagina": 10,
+      "trecho": "Tente puxar uma folhinha: se ela oferecer resistência",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 10"
+    },
+    {
+      "texto": "Não tenha pressa: espere a grama crescer bem antes do primeiro corte.",
+      "pagina": 10,
+      "trecho": "Não tenha pressa. Espere a grama crescer bem.",
+      "fonte": "Tapete Verde: O Gramado Perfeito, p. 10"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "fontes": [
+    "Tapete Verde: O Gramado Perfeito, p. 10",
+    "Tapete Verde: O Gramado Perfeito, p. 9"
+  ],
+  "materia": {
+    "slug": "grama-nova-primeiros-30-dias-sem-perder-o-gramado",
+    "titulo": "Grama nova: os 30 dias que decidem tudo",
+    "descricao": "Plantou grama e tem medo de perder? Veja os 3 erros dos primeiros 30 dias, quando regar, quando pisar e como cortar sem machucar a raiz. Calma, tem jeito.",
+    "introducao": "Você plantou a grama com tanto carinho, e agora vem o medo: será que ela vai pegar? Respire. Quase todo gramado que não vinga se perde nos primeiros 30 dias, e quase sempre por três descuidos bem comuns. Nada de culpa, porque ninguém nasce sabendo. Neste texto, a gente conversa sobre o que a grama nova precisa no começo, os erros que mais atrapalham e o passo a passo simples para ajudar a raiz a agarrar o chão. Tudo com base no ebook O Tapete Verde da Bondade, do André, sem receita complicada. Vamos com calma, um dia de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que o começo é tão delicado",
+        "paragrafos": [
+          "A grama recém-plantada ainda não tem raízes profundas. Pense numa criança no primeiro dia de escola: ela é capaz, mas ainda depende de quem cuida. É assim com o gramado novo. Ele depende totalmente de você nesse começo.",
+          "Isso explica por que a fase inicial é a mais importante. O livro chama esses primeiros 30 dias de vida ou morte, e a gente entende o motivo. Se a planta passar bem por esse período, o resto fica muito mais fácil. A boa notícia é que o cuidado é simples e cabe na rotina."
+        ],
+        "fatosUsados": [
+          1
+        ]
+      },
+      {
+        "titulo": "Erro 1: esquecer de regar no começo",
+        "paragrafos": [
+          "O primeiro erro é o mais perigoso. Três dias de sol forte sem água já podem matar um gramado recém-plantado. Parece pouco tempo, mas a grama nova ainda não alcança a umidade lá embaixo.",
+          "Por isso o livro pede rega todos os dias nos primeiros 15 dias. Se estiver muito calor, regue de manhã cedo e no fim da tarde. Quer saber se está acertando? Enfie o dedo na terra. Se sair seco, a grama está passando sede. Se sair muito barro, é água demais, então diminua um pouco. É um teste simples e não precisa de aparelho nenhum."
+        ],
+        "fatosUsados": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "titulo": "Erro 2: pisar cedo demais",
+        "paragrafos": [
+          "Dá uma vontade enorme de caminhar descalço no gramado novo, eu sei. Mas imagine que a grama está tentando criar dedinhos, que são as raízes, para agarrar o chão. Se você pisa nela agora, esses dedinhos quebram.",
+          "O livro orienta evitar pisar por pelo menos 20 a 30 dias. Se precisar atravessar o espaço, o ideal é dar a volta. Passado esse tempo, o gramado fica firme e você pode aproveitar à vontade."
+        ],
+        "fatosUsados": [
+          5
+        ]
+      },
+      {
+        "titulo": "Erro 3: cortar a grama muito baixo",
+        "paragrafos": [
+          "O primeiro corte também pede calma. Não tenha pressa: espere a grama crescer bem. Quando chegar a hora, nunca corte muito baixo. Deixe a grama com uns 3 a 5 cm de altura.",
+          "O motivo é que, cortando rente, o sol queima a raiz, que ainda é jovem. O livro não indica uma data exata para esse primeiro corte, só pede que você espere a grama crescer bem. Então vale observar o gramado e confiar no seu olhar."
+        ],
+        "fatosUsados": [
+          6,
+          7,
+          9
+        ]
+      },
+      {
+        "titulo": "Como saber se a grama pegou",
+        "paragrafos": [
+          "Depois de um mês, a grama deve estar firme. Tente puxar uma folhinha: se ela oferecer resistência, é sinal de que pegou. Isso quer dizer que as raízes já seguraram a terra.",
+          "Se ela sair fácil, não se desespere. Continue com a rega, o teste do dedo e a paciência. Gramado é coisa de tempo, e cada dia de cuidado conta."
+        ],
+        "fatosUsados": [
+          8
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes devo regar a grama recém-plantada?",
+        "resposta": "Nos primeiros 15 dias, todos os dias. Se estiver muito calor, regue de manhã cedo e no fim da tarde. O livro não traz um número de regas para depois desse período, então use o teste do dedo."
+      },
+      {
+        "pergunta": "Quando posso pisar no gramado novo?",
+        "resposta": "O livro pede para evitar pisar por pelo menos 20 a 30 dias, para não quebrar as raízes que a grama está criando."
+      },
+      {
+        "pergunta": "Qual é a altura certa no primeiro corte?",
+        "resposta": "Deixe a grama com uns 3 a 5 cm de altura e nunca corte muito baixo, porque o sol queima a raiz jovem."
+      }
+    ],
+    "conclusao": "Os primeiros 30 dias pedem três coisas: água, paciência e cortes gentis. Regue todo dia no começo, não pise cedo e não corte rente. Depois de um mês, puxe uma folhinha para ver se ela pegou. Se der certo, comemore. Se ainda não, siga com calma, porque a grama perdoa. Salve este texto para a hora da dúvida e conte para quem também está plantando o seu tapete verde. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

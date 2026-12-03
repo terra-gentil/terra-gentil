@@ -1,0 +1,215 @@
+{
+  "dia": "2026-12-04",
+  "palavra": "TOMATE",
+  "especie": "Solanum lycopersicum",
+  "nome": "Tomate",
+  "tema": null,
+  "serie": "3 erros",
+  "gancho": "Três erros que fazem o tomate em vaso desanimar, e o jeito simples de corrigir.",
+  "resumo": "Vaso pequeno, água parada e calor demais são os erros que mais atrapalham. A correção é drenagem, teste do dedo e proteção do vaso.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Tomate",
+      "linha1": "3 erros que",
+      "linha2": "desanimam seu",
+      "linha3": "tomate no vaso",
+      "destaque": "e o conserto"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Vaso pequeno",
+      "linha2": "demais para o",
+      "destaque": "tomateiro",
+      "texto": "Ele precisa de espaço. Busque vasos de, no mínimo, 20 litros. Um balde bem lavado já serve.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Água parada",
+      "linha2": "no fundo do",
+      "destaque": "vaso",
+      "texto": "As raízes apodrecem e a planta pode murchar de repente, mesmo com a terra úmida.",
+      "nota": "Quase todo mundo começa assim."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Calor demais",
+      "linha2": "esquentando o",
+      "destaque": "vaso",
+      "texto": "O sol pode esquentar tanto o vaso que sofrem as raízes. Folha murcha à tarde é pedido de socorro.",
+      "nota": "Um gesto pequeno resolve."
+    },
+    {
+      "linha1": "Faça uma camada",
+      "linha2": "de drenagem no",
+      "destaque": "fundo do vaso",
+      "texto": "Coloque argila expandida, com a altura de dois a três dedos, e deixe a água escoar pelos furos.",
+      "dica": "Um tecido velho por cima das pedras evita que a terra entupa os furos."
+    },
+    {
+      "linha1": "Regou demais?",
+      "linha2": "Use o teste",
+      "destaque": "do dedo",
+      "texto": "Enfie o dedo na terra. Saiu seco e limpo? Hora de dar água. Sujo e úmido? Espere.",
+      "dica": "Na dúvida, não regue hoje. Espere até amanhã."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Só folha e",
+      "linha2": "nenhum",
+      "destaque": "tomate?",
+      "texto": "Adubo com muito nitrogênio faz virar um matagal e esquecer dos frutos. Evite o excesso de esterco fresco.",
+      "nota": "Aos poucos a planta responde."
+    },
+    {
+      "texto": "Cuide com calma e o tomateiro devolve em frutos. Salve este post para a próxima rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "O tomateiro precisa de espaço: o vaso deve ter no mínimo 20 litros.",
+      "pagina": 3,
+      "trecho": "Busque vasos de, no mínimo, 20 litros",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 3"
+    },
+    {
+      "texto": "Se a água fica parada no fundo do vaso, as raízes apodrecem e a planta murcha de repente, mesmo com a terra úmida.",
+      "pagina": 3,
+      "trecho": "as raízes apodrecem e a planta murcha de repente",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 3"
+    },
+    {
+      "texto": "No fundo do vaso, vai uma camada de argila expandida com a altura de dois a três dedos.",
+      "pagina": 3,
+      "trecho": "coloque uma camada de 2 a 3 dedos de argila expandida",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 3"
+    },
+    {
+      "texto": "O tomateiro precisa de sol direto, de quatro a seis horas no mínimo, mas sofre com o calor forte da tarde.",
+      "pagina": 7,
+      "trecho": "O tomateiro precisa de, no mínimo, 4 a 6 horas de sol direto",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 7"
+    },
+    {
+      "texto": "O sol pode esquentar tanto o vaso que fritam as raízes. Envolver o vaso com um tecido claro ajuda.",
+      "pagina": 7,
+      "trecho": "envolver o vaso com um tecido claro",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 7"
+    },
+    {
+      "texto": "Adubo demais de nitrogênio faz a planta virar um matagal de folhas e esquecer dos frutos.",
+      "pagina": 10,
+      "trecho": "a planta entende que deve crescer como um matagal, mas esquece de produzir frutos",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 10"
+    },
+    {
+      "texto": "Teste do dedo: enfie o dedo na terra. Saiu seco e limpo, é hora de dar água. Sujo e úmido, não precisa regar.",
+      "pagina": 8,
+      "trecho": "Saiu seco e limpo? É hora de dar água",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 8"
+    },
+    {
+      "texto": "Na dúvida, não regue hoje. Espere até amanhã.",
+      "pagina": 8,
+      "trecho": "Na dúvida, não regue hoje. Espere amanhã.",
+      "fonte": "Tomate em Vaso: Colheita Farta, p. 8"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fontes": [
+    "Tomate em Vaso: Colheita Farta, p. 3",
+    "Tomate em Vaso: Colheita Farta, p. 7",
+    "Tomate em Vaso: Colheita Farta, p. 10",
+    "Tomate em Vaso: Colheita Farta, p. 8"
+  ],
+  "materia": {
+    "slug": "tomate-em-vaso-3-erros-que-atrapalham-a-colheita",
+    "titulo": "Tomate em vaso: 3 erros que atrapalham a colheita",
+    "descricao": "Seu tomate em vaso não vai bem? Veja três erros bem comuns, vaso pequeno, água parada e calor demais, e o jeito gentil de corrigir cada um, sem culpa.",
+    "introducao": "Se o seu tomateiro no vaso da varanda murchou, ficou só folha ou não deu nenhum fruto, respire. Isso não quer dizer que você não leva jeito. O tomate é uma planta generosa, mas sensível: ele sente calor, sente sede e precisa de espaço. Neste texto, a gente conversa sobre três erros bem comuns, e sobre o que fazer em cada um, sem química pesada e sem palavra difícil. Tudo com base no ebook do tomate em vaso do André. Quem já perdeu planta sabe como dói, e é por isso que vale ir com calma, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Erro 1: o vaso pequeno demais",
+        "paragrafos": [
+          "O primeiro erro costuma acontecer antes mesmo de pôr a mão na terra. É querer que um gigante more numa caixa de fósforos. Quando o vaso é pequeno, a raiz não tem onde esticar, e a planta vive estressada. O tomateiro precisa de espaço para crescer e buscar o que precisa na terra.",
+          "A regra de ouro do ebook é simples: busque vasos de, no mínimo, 20 litros. E não precisa gastar com vaso caro. Um balde bem lavado, uma lata grande ou uma caixa organizadora furada servem muito bem. O tomate não liga para a marca, ele liga para o volume de terra."
+        ],
+        "fatosUsados": [
+          0
+        ]
+      },
+      {
+        "titulo": "Erro 2: deixar a água parada no fundo",
+        "paragrafos": [
+          "O tomate gosta de água, mas não gosta de ficar com o pé molhado. Se a água fica parada no fundo do vaso, as raízes apodrecem. O mais traiçoeiro é que a planta pode murchar de repente, mesmo com a terra úmida. Por isso o vaso precisa ter furos embaixo.",
+          "Para ajudar a água a escoar, o livro sugere uma camada de argila expandida no fundo, com a altura de dois a três dedos. Pedras de construção ou cacos de telha também servem. Se puder, ponha um pedaço de tecido velho por cima antes da terra, para ela não entupir os furos."
+        ],
+        "fatosUsados": [
+          1,
+          2
+        ]
+      },
+      {
+        "titulo": "Como saber a hora de regar",
+        "paragrafos": [
+          "Em vez de seguir calendário, use o dedo. Enfie o dedo na terra. Se saiu seco e limpo, é hora de dar água. Se saiu sujo e úmido, não precisa regar ainda. O clima muda, e a planta não sabe que dia da semana é.",
+          "Quando bater a dúvida, o livro dá um conselho que eu adoro: na dúvida, não regue hoje, espere até amanhã. É muito mais fácil salvar um tomateiro seco do que um que já apodreceu por dentro."
+        ],
+        "fatosUsados": [
+          6,
+          7
+        ]
+      },
+      {
+        "titulo": "Erro 3: o calor demais no vaso",
+        "paragrafos": [
+          "O tomateiro precisa de sol direto, de quatro a seis horas no mínimo. Sem isso, ele cresce magrelo. Só que o calor excessivo é o grande vilão de quem planta em varanda. Se as folhas murcham à tarde e voltam ao normal à noite, a planta está pedindo socorro.",
+          "O sol também pode esquentar tanto o vaso, principalmente os de plástico preto, que as raízes sofrem. Uma ideia do ebook é envolver o vaso com um tecido claro. Outra é mudar o vaso de lugar, para ele pegar o sol da manhã e ficar protegido do pico do calor à tarde."
+        ],
+        "fatosUsados": [
+          3,
+          4
+        ]
+      },
+      {
+        "titulo": "E se cresce muita folha e não dá fruto?",
+        "paragrafos": [
+          "Às vezes o tomateiro está lindo e verde, mas cadê o tomate? O livro explica que adubo com muito nitrogênio, como esterco fresco em excesso, faz a planta virar um matagal e esquecer de produzir frutos.",
+          "Nesse caso, o conselho é evitar o excesso de esterco fresco e usar adubos ricos em fósforo e potássio, que estimulam flores e frutos. Sem pressa, vá corrigindo aos poucos. A planta agradece."
+        ],
+        "fatosUsados": [
+          5
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Qual o tamanho mínimo do vaso para tomate?",
+        "resposta": "O ebook pede vasos de, no mínimo, 20 litros. Um balde bem lavado, uma lata grande ou uma caixa organizadora furada funcionam, desde que tenham furos embaixo."
+      },
+      {
+        "pergunta": "Quantas vezes devo regar o tomate em vaso?",
+        "resposta": "O ebook pede para esquecer o calendário fixo e usar o teste do dedo: se saiu seco e limpo, é hora de dar água. Na dúvida, espere até amanhã."
+      },
+      {
+        "pergunta": "Meu tomate murchou à tarde, morreu?",
+        "resposta": "Se as folhas murcham à tarde e voltam ao normal à noite, a planta está pedindo socorro contra o calor. Dá para protegê-la mudando o vaso de lugar ou envolvendo o vaso com um tecido claro."
+      }
+    ],
+    "conclusao": "Tomate em vaso pede pouca coisa: espaço, escoamento e um pouco de proteção contra o calor. Escolha um vaso grande, garanta os furos e a drenagem, faça o teste do dedo e, na dúvida, espere até amanhã. Errar faz parte, e o tomateiro costuma perdoar quem cuida com calma. Salve este texto para a próxima vez que bater a dúvida e conte para quem também planta com medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

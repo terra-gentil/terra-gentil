@@ -1,0 +1,20 @@
+{
+  "dia": "2026-12-04",
+  "molde": "jornal",
+  "especie": "Solanum lycopersicum",
+  "credito": "Foto: Forest & Kim Starr / Wikimedia Commons (CC BY 3.0)",
+  "provedor": "commons",
+  "avisos": [
+    {
+      "slide": "2026-12-04-jornal-05.png",
+      "textoFora": [
+        "Coloque argila expandida, com a altura d",
+        "@canalterragentil",
+        "Deslize"
+      ]
+    }
+  ],
+  "noticia": "https://terragentil.com.br/noticias/tomate-em-vaso-3-erros-que-atrapalham-a-colheita",
+  "capa": "tomate-B-1.jpg",
+  "dentro": "tomate-C-1.jpg"
+}

@@ -1,0 +1,232 @@
+{
+  "dia": "2026-12-05",
+  "palavra": "CODIGO",
+  "especie": "Epipremnum aureum",
+  "nome": "Jiboia",
+  "tema": null,
+  "serie": "3 erros",
+  "gancho": "A maioria das pessoas mata a planta por amor: o erro de regar demais.",
+  "resumo": "Três erros de rega e dois gestos simples: o teste do dedo e regar até a água sair pelos furos.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "Você ama tanto",
+      "linha2": "que acaba",
+      "linha3": "afogando a",
+      "destaque": "sua planta"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Regar por",
+      "linha2": "excesso de",
+      "destaque": "amor",
+      "texto": "A água demais enche os espaços de ar da terra. A raiz fica submersa, sufoca e começa a apodrecer.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Regar pelo",
+      "linha2": "calendário e não",
+      "destaque": "pelo dedo",
+      "texto": "Regar a cada 3 dias é receita para o desastre. A planta não olha o calendário, quem manda é a terra.",
+      "nota": "Quase todo mundo começa assim."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Vaso de molho",
+      "linha2": "na água do",
+      "destaque": "prato",
+      "texto": "Não deixe o vaso mais de 30 minutos na água do prato. Se o prato estiver cheio, jogue a água fora.",
+      "nota": "Um gesto pequeno resolve."
+    },
+    {
+      "linha1": "Enfie o dedo",
+      "linha2": "na terra até a",
+      "destaque": "segunda falange",
+      "texto": "Dedo limpo e seco: a planta está com sede, é hora de regar. Sujo e úmido: espere, ainda tem umidade.",
+      "dica": "Uns 3 a 5 centímetros de fundura já bastam."
+    },
+    {
+      "linha1": "Hora de regar?",
+      "linha2": "Regue até sair",
+      "destaque": "por baixo",
+      "texto": "Despeje a água devagar até ela sair pelos furos de drenagem. Assim a terra toda se hidrata.",
+      "dica": "Deixe o excesso escorrer por completo antes de devolver o vaso."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Folha murcha",
+      "linha2": "nem sempre",
+      "destaque": "é sede",
+      "texto": "Raiz podre não absorve água, e a planta parece desidratada mesmo encharcada. Confira a terra antes de regar.",
+      "nota": "Olhar com calma já ajuda."
+    },
+    {
+      "texto": "Regue só quando ela pedir e a planta devolve em folhas verdes. Salve este post para a próxima rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "A maioria das pessoas mata suas plantas por amor. O maior assassino das plantas de interior é a rega em excesso.",
+      "pagina": 9,
+      "trecho": "A maioria das pessoas mata suas plantas por amor.",
+      "fonte": "O Código Secreto das Plantas, p. 9"
+    },
+    {
+      "texto": "Com água demais, os espaços de ar da terra se enchem. A raiz fica submersa, sufoca e começa a apodrecer.",
+      "pagina": 10,
+      "trecho": "A raiz fica submersa, sufoca e começa a apodrecer",
+      "fonte": "O Código Secreto das Plantas, p. 10"
+    },
+    {
+      "texto": "Raiz podre não absorve água. Por isso a planta pode parecer desidratada, com folhas murchas, mesmo estando encharcada.",
+      "pagina": 10,
+      "trecho": "Uma raiz podre não consegue absorver água, o que ironicamente faz a planta parecer desidratada",
+      "fonte": "O Código Secreto das Plantas, p. 10"
+    },
+    {
+      "texto": "Regar a cada 3 dias, no calendário, é receita para o desastre. A regra é esquecer o calendário.",
+      "pagina": 11,
+      "trecho": "A regra de 'regar a cada 3 dias' é a receita para o desastre.",
+      "fonte": "O Código Secreto das Plantas, p. 11"
+    },
+    {
+      "texto": "Teste do dedo: enfie o dedo na terra até a segunda falange, uns 3 a 5 centímetros de fundura.",
+      "pagina": 11,
+      "trecho": "Até a segunda falange (cerca de 3 a 5 cm de profundidade)",
+      "fonte": "O Código Secreto das Plantas, p. 11"
+    },
+    {
+      "texto": "Dedo limpo e seco quer dizer que a planta está com sede e é hora de regar.",
+      "pagina": 11,
+      "trecho": "A planta está com sede. É hora de regar",
+      "fonte": "O Código Secreto das Plantas, p. 11"
+    },
+    {
+      "texto": "Dedo sujo e úmido: espere, porque o solo ainda tem umidade suficiente.",
+      "pagina": 11,
+      "trecho": "Espere. O solo ainda tem umidade suficiente",
+      "fonte": "O Código Secreto das Plantas, p. 11"
+    },
+    {
+      "texto": "Regue devagar sobre a terra até a água sair pelos furos de drenagem. Assim a terra toda se hidrata, não só a superfície.",
+      "pagina": 15,
+      "trecho": "até que ela comece a sair pelos furos de drenagem do vaso",
+      "fonte": "O Código Secreto das Plantas, p. 15"
+    },
+    {
+      "texto": "Deixe o excesso escorrer. Nunca deixe o vaso mais de 30 minutos na água do prato, e se o prato estiver cheio, jogue a água fora.",
+      "pagina": 15,
+      "trecho": "Nunca, jamais, deixe o vaso submerso em água no prato por mais de 30 minutos",
+      "fonte": "O Código Secreto das Plantas, p. 15"
+    },
+    {
+      "texto": "No inverno e na época fria a planta desacelera e a evaporação é menor, então reduza bastante a frequência das regas.",
+      "pagina": 13,
+      "trecho": "Reduza significativamente a frequência das regas para evitar o encharcamento.",
+      "fonte": "O Código Secreto das Plantas, p. 13"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "fontes": [
+    "O Código Secreto das Plantas, p. 9",
+    "O Código Secreto das Plantas, p. 10",
+    "O Código Secreto das Plantas, p. 11",
+    "O Código Secreto das Plantas, p. 15",
+    "O Código Secreto das Plantas, p. 13"
+  ],
+  "materia": {
+    "slug": "jiboia-rega-certa-sem-afogar-a-planta",
+    "titulo": "Jiboia: como regar sem afogar a planta",
+    "descricao": "A maioria das pessoas mata a planta por amor. Veja o teste do dedo, como regar até a água sair pelos furos e três erros de rega para largar já, sem culpa.",
+    "introducao": "Se a sua jiboia está com folhas moles, murchas ou amareladas, respire fundo. Quase sempre o problema não é falta de carinho, é carinho demais. O ebook O Código Secreto das Plantas, do André, diz sem rodeios que a maioria das pessoas mata suas plantas por amor. Isso não é motivo de culpa. É só um sinal de que você se importa. Neste texto, a gente vai conversar sobre três erros de rega bem comuns, sobre o teste do dedo, que é a única regra que você precisa guardar, e sobre o jeito certo de molhar a terra. Tudo no ritmo da varanda, sem receita complicada e sem bronca. Quem já perdeu planta sabe como dói, e é por isso que vale ir com calma, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que o excesso de água faz tanto mal",
+        "paragrafos": [
+          "O livro chama a rega em excesso de maior assassino das plantas de interior. A explicação é bonita: imagine a raiz como um pulmão. Ela absorve água e nutrientes, mas também precisa de ar para respirar. Quando a gente rega demais, os espaços de ar da terra ficam cheios de água, e a raiz fica submersa, sufoca e começa a apodrecer.",
+          "Repare que isso não é falta de cuidado. É o contrário. É o gesto de quem olha para a planta todo dia e pensa em dar mais um golinho, só por garantia. A boa notícia é que dá para mudar o hábito sem sofrimento."
+        ],
+        "fatosUsados": [
+          0,
+          1
+        ]
+      },
+      {
+        "titulo": "Folha murcha nem sempre é sede",
+        "paragrafos": [
+          "Aqui mora uma pegadinha que enganou muita gente. Uma raiz podre não consegue absorver água, e isso, ironicamente, faz a planta parecer desidratada, com as folhas murchas. A pessoa vê a folha caída, acha que é sede e rega de novo, o que piora tudo.",
+          "Por isso, antes de molhar, vale conferir a terra. Folha murcha com terra ainda úmida é um sinal para esperar e observar, e não para regar mais. Respirar e olhar com calma já resolve boa parte do problema."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "O erro do calendário e o teste do dedo",
+        "paragrafos": [
+          "Muita gente cria uma regra: regar a cada três dias, ou toda segunda e quinta. O livro é direto: essa regra é a receita para o desastre, porque a planta não sabe que dia é hoje. Quem manda é a terra.",
+          "O teste do dedo é simples. Enfie o dedo na terra até a segunda falange, que dá cerca de 3 a 5 centímetros. Se o dedo sair limpo e seco, a planta está com sede e é hora de regar. Se sair sujo e úmido, espere, porque o solo ainda tem umidade suficiente. Dá para repetir sempre que bater a dúvida."
+        ],
+        "fatosUsados": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "titulo": "Como regar de verdade e o cuidado com o prato",
+        "paragrafos": [
+          "Na hora de regar, despeje a água devagar sobre a terra até ela começar a sair pelos furos de drenagem do vaso. Assim a terra toda é hidratada, e não só a superfície.",
+          "Depois, deixe o excesso escorrer por completo. O livro é firme neste ponto: nunca deixe o vaso mais de 30 minutos na água do prato. Se o prato estiver cheio, jogue a água fora. É um gesto de segundos que evita muita dor de cabeça."
+        ],
+        "fatosUsados": [
+          7,
+          8
+        ]
+      },
+      {
+        "titulo": "E quando esfria?",
+        "paragrafos": [
+          "O livro lembra que, no inverno e na época fria, a planta desacelera e a água evapora menos. Por isso, reduza bastante a frequência das regas para evitar o encharcamento.",
+          "O livro não dá um número de dias para essa época, e de propósito. A resposta continua sendo o dedo na terra: se ainda está úmido, a jiboia pode esperar."
+        ],
+        "fatosUsados": [
+          9
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar a jiboia?",
+        "resposta": "O livro não dá um número fixo e pede para esquecer o calendário. Faça o teste do dedo e regue só quando ele sair limpo e seco."
+      },
+      {
+        "pergunta": "A folha da jiboia está murcha. Devo regar?",
+        "resposta": "Primeiro confira a terra. Raiz podre não absorve água e a planta pode parecer desidratada mesmo encharcada. Se a terra está úmida, espere."
+      },
+      {
+        "pergunta": "Posso deixar água no prato do vaso?",
+        "resposta": "Nunca por mais de 30 minutos. Se o prato estiver cheio, jogue a água fora."
+      }
+    ],
+    "conclusao": "Regar bem é um ato de paciência, e não de pressa. Faça o teste do dedo, regue até a água sair pelos furos, deixe escorrer e jogue fora a água do prato. Na dúvida, espere mais um dia. Você não é culpado de nada, só estava cuidando com muito amor. Salve este texto para a próxima vez que a dúvida bater. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

@@ -1,0 +1,224 @@
+{
+  "dia": "2026-12-06",
+  "palavra": "IMORTAL",
+  "especie": "Dracaena trifasciata",
+  "nome": "Espada-de-são-jorge",
+  "tema": null,
+  "serie": "3 erros",
+  "gancho": "A espada-de-são-jorge só morre de um jeito: afogada, por excesso de cuidado.",
+  "resumo": "Três erros de rega com a espada-de-são-jorge e o teste do dedo, que diz a hora certa de regar.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "A espada só morre",
+      "linha2": "de um jeito:",
+      "linha3": "excesso de",
+      "destaque": "carinho"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Regar pelo",
+      "linha2": "calendário, como",
+      "destaque": "a cada 3 dias",
+      "texto": "O ebook pede para esquecer o calendário. Regra fixa é receita para o desastre. Quem manda é a terra.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Regar quando",
+      "linha2": "está na",
+      "destaque": "dúvida",
+      "texto": "Na dúvida, não regue. A espada prefere a seca ao excesso de água.",
+      "nota": "Esperar um dia não machuca."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Folha amarela",
+      "linha2": "e mais",
+      "destaque": "água",
+      "texto": "O amarelo na espada é um pedido de socorro: ela está se afogando. A cura é parar de regar por semanas.",
+      "nota": "Um gesto pequeno resolve."
+    },
+    {
+      "linha1": "Enfie o dedo",
+      "linha2": "na terra até a",
+      "destaque": "segunda falange",
+      "texto": "Isso dá uns 3 a 5 cm de fundo. É o teste que vale para todo o esquadrão.",
+      "dica": "Faça sempre que a dúvida bater. Com o tempo você conhece o ritmo da sua planta."
+    },
+    {
+      "linha1": "Dedo limpo",
+      "linha2": "e seco? Hora",
+      "destaque": "de regar",
+      "texto": "Saiu sujo e úmido? Espere, a terra ainda tem umidade suficiente.",
+      "dica": "Esquecer não é problema. Ela aguenta semanas sem rega."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "No inverno",
+      "linha2": "ela pode ficar",
+      "destaque": "meses sem água",
+      "texto": "Planta parada no frio não é abandono. A espada está descansando e quase não pede nada.",
+      "nota": "Regue menos, observe mais."
+    },
+    {
+      "texto": "Cuide com calma e ela devolve em folhas firmes. Salve este post para a próxima dúvida na rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "O único jeito fácil de matar a espada-de-são-jorge é afogando.",
+      "pagina": 6,
+      "trecho": "O único jeito fácil de matá-la é afogando",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 6"
+    },
+    {
+      "texto": "Na dúvida, não regue. Ela prefere a seca ao excesso de água.",
+      "pagina": 6,
+      "trecho": "Na dúvida, não regue Ela prefere a seca ao excesso de amor líquido",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 6"
+    },
+    {
+      "texto": "Regar por calendário, como a cada 3 dias, leva ao desastre com qualquer planta do esquadrão.",
+      "pagina": 14,
+      "trecho": "é a receita para o desastre com qualquer membro do seu esquadrão",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 14"
+    },
+    {
+      "texto": "Teste do dedo: enfie o dedo na terra até a segunda falange, uns 3 a 5 cm de fundo.",
+      "pagina": 14,
+      "trecho": "Até a segunda falange (cerca de 3 a 5 cm de profundidade)",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 14"
+    },
+    {
+      "texto": "Se o dedo sair limpo e seco, a planta está com sede e é hora de regar.",
+      "pagina": 14,
+      "trecho": "A planta está com sede. É hora de regar",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 14"
+    },
+    {
+      "texto": "Se o dedo sair sujo e úmido, espere: a terra ainda tem umidade suficiente.",
+      "pagina": 14,
+      "trecho": "O solo ainda tem umidade suficiente para todos os membros",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 14"
+    },
+    {
+      "texto": "Folha amarela na espada pede o contrário do que parece: parar de regar por semanas.",
+      "pagina": 17,
+      "trecho": "Cure parando de regar completamente por semanas",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 17"
+    },
+    {
+      "texto": "Ela guarda água nas folhas e aguenta semanas sem rega.",
+      "pagina": 7,
+      "trecho": "pode passar semanas sem rega",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 7"
+    },
+    {
+      "texto": "No inverno a espada pode ficar meses sem água.",
+      "pagina": 15,
+      "trecho": "Espada e Zamioculca podem ficar meses sem água!",
+      "fonte": "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 15"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fontes": [
+    "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 6",
+    "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 14",
+    "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 17",
+    "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 7",
+    "O Esquadrão Imortal: 6 Plantas Indestrutíveis, p. 15"
+  ],
+  "materia": {
+    "slug": "espada-de-sao-jorge-como-regar-sem-afogar",
+    "titulo": "Espada-de-são-jorge: como regar sem afogar",
+    "descricao": "A espada-de-são-jorge só morre de um jeito fácil: afogada. Veja os 3 erros de rega mais comuns e use o teste do dedo para acertar a hora de regar com calma.",
+    "introducao": "Se você já perdeu planta e ficou com a pontada de culpa, respire. A espada-de-são-jorge é a porta de entrada mais segura da jardinagem, e mesmo assim muita gente consegue machucá-la sem querer. O motivo quase sempre é o mesmo: cuidado demais. Neste texto, a gente conversa sobre três erros de rega e sobre um gesto simples, o teste do dedo, que ajuda a saber a hora certa. Tudo com base no ebook O Esquadrão Imortal, do André, sem receita complicada e sem bronca. Quem já errou sabe como dói, e é por isso que vale ir com calma, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que a espada morre de excesso de carinho",
+        "paragrafos": [
+          "A espada-de-são-jorge tem fama de indestrutível, e a fama é merecida. Mas o ebook é bem honesto num ponto: o único jeito fácil de matá-la é afogando. Ou seja, a planta que aguenta tanta coisa pode sucumbir justamente ao gesto mais bem-intencionado, que é regar por amor.",
+          "Ela guarda água nas folhas. Por isso, pode passar semanas sem rega e continuar firme. Quem viaja, esquece ou tem a rotina corrida costuma ter sorte com ela. O perigo mora no vaso sempre molhado, não na terra seca."
+        ],
+        "fatosUsados": [
+          0,
+          7
+        ]
+      },
+      {
+        "titulo": "Erro 1: regar pelo calendário",
+        "paragrafos": [
+          "Muita gente cria uma regra: regar a cada três dias, ou toda segunda e quinta. O livro é direto, e pede para esquecer o calendário. Regar a cada 3 dias é a receita para o desastre com qualquer planta do esquadrão, e a espada não é exceção.",
+          "A explicação é simples. A planta não sabe que dia é hoje. Quem manda é a terra. O clima muda, a casa muda, e a umidade do vaso muda junto. Um calendário fixo ignora tudo isso e acaba entregando água quando ela não faz falta."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "Erro 2: regar na dúvida",
+        "paragrafos": [
+          "Existe uma frase do André que vale ouro: na dúvida, não regue. A espada prefere a seca ao excesso de água. Se você ficou pensando se está na hora, provavelmente ainda não está.",
+          "Esperar mais um dia raramente causa dano. Regar sem precisar pode causar. Então, quando a dúvida bater, respire, deixe a regadeira de lado e use o teste do dedo, que a gente explica logo abaixo."
+        ],
+        "fatosUsados": [
+          1
+        ]
+      },
+      {
+        "titulo": "Erro 3: ler a folha amarela do jeito errado",
+        "paragrafos": [
+          "Folha amarela dá um susto, e o primeiro impulso é regar mais. Só que, na espada, o ebook traduz o amarelo como um pedido de socorro: estou me afogando. A cura é parar de regar completamente por semanas.",
+          "No inverno, a calma deve ser ainda maior. A espada pode ficar meses sem água nessa época. Se a casa esfriou e a planta parece parada, não é abandono. É descanso, e ela não está pedindo nada."
+        ],
+        "fatosUsados": [
+          6,
+          8
+        ]
+      },
+      {
+        "titulo": "O teste do dedo no lugar do calendário",
+        "paragrafos": [
+          "Para saber a hora certa, enfie o dedo na terra até a segunda falange, que dá cerca de 3 a 5 centímetros de fundo. É um teste simples e vale para todo o esquadrão.",
+          "Se o dedo sair limpo e seco, a planta está com sede e é hora de regar. Se sair sujo e úmido, espere, porque a terra ainda tem umidade suficiente. Faça sempre que bater a dúvida e, com o tempo, você passa a conhecer o ritmo da sua planta."
+        ],
+        "fatosUsados": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar a espada-de-são-jorge?",
+        "resposta": "O livro não dá um número fixo, e de propósito: ele pede para esquecer o calendário. Use o teste do dedo e só regue quando o dedo sair limpo e seco."
+      },
+      {
+        "pergunta": "Minha espada ficou com folha amarela. Devo regar mais?",
+        "resposta": "Segundo o ebook, folha amarela na espada quer dizer que ela está se afogando. A cura é parar de regar completamente por semanas."
+      },
+      {
+        "pergunta": "A espada aguenta se eu esquecer de regar?",
+        "resposta": "Aguenta bem. Ela guarda água nas folhas e pode passar semanas sem rega. No inverno, pode até ficar meses sem água."
+      }
+    ],
+    "conclusao": "Regar a espada-de-são-jorge bem é menos sobre quantidade de carinho e mais sobre o momento certo. Esqueça o calendário, faça o teste do dedo e, na dúvida, espere. A planta agradece, e você ganha tranquilidade. Salve este texto para a próxima vez que a dúvida bater e conte para quem também cuida de planta com medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

@@ -1,0 +1,215 @@
+{
+  "dia": "2026-12-07",
+  "palavra": "GRATIDAO",
+  "especie": "Dracaena trifasciata",
+  "nome": "Espada-de-são-jorge",
+  "tema": "regar",
+  "serie": "Socorro",
+  "gancho": "Folha amarela e mole não é falta de carinho: o livro diz que é excesso de cuidado.",
+  "resumo": "Três sinais da planta (amarela e mole, marrom e seca, caule comprido) e dois gestos: o teste do dedo e regar só quando ela pedir.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Sinais",
+      "linha1": "Folha amarela",
+      "linha2": "e mole não é",
+      "linha3": "falta de",
+      "destaque": "carinho"
+    },
+    {
+      "tarja": "Sinal 1",
+      "linha1": "Folha amarela",
+      "linha2": "e mole pede",
+      "destaque": "menos amor",
+      "texto": "Segundo o livro, é a planta pedindo menos amor sufocante. É excesso de cuidado, não descuido.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Sinal 2",
+      "linha1": "Folha marrom",
+      "linha2": "e seca é",
+      "destaque": "sede",
+      "texto": "Aqui é o contrário: ela precisa de água ou de mais umidade no ar.",
+      "nota": "Dá para ajustar."
+    },
+    {
+      "tarja": "Sinal 3",
+      "linha1": "Caule comprido",
+      "linha2": "buscando",
+      "destaque": "luz",
+      "texto": "A planta se estica em busca de luz. Ela precisa chegar mais perto da janela.",
+      "nota": "Um passinho resolve."
+    },
+    {
+      "linha1": "Pare e respire,",
+      "linha2": "faça o teste do",
+      "destaque": "dedo",
+      "texto": "Antes de regar, pare, respire e faça o Teste do Dedo com calma.",
+      "dica": "Água demais apodrece a raiz, como excesso de proteção."
+    },
+    {
+      "linha1": "Regue só quando",
+      "linha2": "a planta",
+      "destaque": "pedir",
+      "texto": "Regue apenas quando ela pedir e, quando regar, regue com amor.",
+      "dica": "Na dúvida, espere mais um dia e olhe os sinais de novo."
+    },
+    {
+      "tarja": "Para lembrar",
+      "linha1": "Errou? Isso faz",
+      "linha2": "parte da",
+      "destaque": "jornada",
+      "texto": "Todo jardineiro experiente já perdeu plantas. Diante de uma folha amarela, sinta curiosidade, não culpa.",
+      "nota": "Você não está sozinho."
+    },
+    {
+      "texto": "Cuide com calma e ela conversa com você. Salve este post para a próxima vez que a folha amarelar.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Folha amarela e mole é um pedido de socorro por menos amor sufocante: é excesso de cuidado.",
+      "pagina": 23,
+      "trecho": "Preciso de menos amor sufocante!' É excesso de cuidado",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 23"
+    },
+    {
+      "texto": "Folha marrom e seca pede água ou mais umidade no ar.",
+      "pagina": 23,
+      "trecho": "Precisa de água ou umidade do ar",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 23"
+    },
+    {
+      "texto": "Caule comprido, esticado, é a planta procurando luz: ela precisa chegar mais perto da janela.",
+      "pagina": 23,
+      "trecho": "Precisa se aproximar da janela",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 23"
+    },
+    {
+      "texto": "Água demais apodrece a raiz, como o excesso de proteção.",
+      "pagina": 6,
+      "trecho": "Água demais apodrece a raiz, como excesso de proteção",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 6"
+    },
+    {
+      "texto": "Antes de regar, o livro pede para parar, respirar e fazer o Teste do Dedo.",
+      "pagina": 21,
+      "trecho": "Pare. Respire. Faça o Teste do Dedo",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 21"
+    },
+    {
+      "texto": "Regue só quando a planta pedir, e quando regar, regue com amor.",
+      "pagina": 22,
+      "trecho": "Regue apenas quando a planta pedir, e quando regar, regue com amor",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 22"
+    },
+    {
+      "texto": "Todo jardineiro experiente já perdeu plantas. Errar faz parte, e a folha amarela pode virar curiosidade em vez de culpa.",
+      "pagina": 26,
+      "trecho": "Todo jardineiro experiente já perdeu plantas",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 26"
+    },
+    {
+      "texto": "A espada-de-são-jorge gosta de regas esporádicas, com a terra secando por completo entre uma e outra.",
+      "pagina": 9,
+      "trecho": "permitindo que a terra seque completamente entre uma e outra",
+      "fonte": "Plantas da Gratidão: Proteção para o Lar, p. 9"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "fontes": [
+    "Plantas da Gratidão: Proteção para o Lar, p. 23",
+    "Plantas da Gratidão: Proteção para o Lar, p. 6",
+    "Plantas da Gratidão: Proteção para o Lar, p. 21",
+    "Plantas da Gratidão: Proteção para o Lar, p. 22",
+    "Plantas da Gratidão: Proteção para o Lar, p. 26"
+  ],
+  "materia": {
+    "slug": "folha-amarela-e-mole-o-que-a-planta-esta-pedindo",
+    "titulo": "Folha amarela e mole: o que sua planta pede",
+    "descricao": "Folha amarela e mole, marrom e seca ou caule comprido? Entenda o que cada sinal quer dizer, faça o teste do dedo e regue sem culpa e sem medo de errar.",
+    "introducao": "Se você olhou para a sua planta e viu a folha amarela e mole, respire fundo. Não é bronca da natureza, nem prova de que você não leva jeito. A planta fala o tempo todo, só que devagar, com sinais que a gente aprende a ler com o tempo. Neste texto, a gente conversa sobre três sinais bem comuns: a folha amarela e mole, a folha marrom e seca e o caule comprido, esticado. Depois, vem o passo simples que ajuda na hora da dúvida: o teste do dedo. Tudo com base no ebook Plantas da Gratidão, do André, sem receita complicada e sem culpa. Quem já perdeu planta sabe como dói, e por isso vale ir com calma, um sinal de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Folha amarela e mole: excesso de cuidado",
+        "paragrafos": [
+          "Esse é o sinal que mais assusta, e o livro traduz de um jeito carinhoso: a planta está dizendo que precisa de menos amor sufocante. Em outras palavras, é excesso de cuidado. Quase sempre, quem tem esse problema é justamente quem mais ama a sua planta e quer ver tudo bonito.",
+          "O livro também lembra que água demais apodrece a raiz, como o excesso de proteção. Ou seja, o gesto que parece o mais gentil pode ser o que mais pesa. Se a folha está amarela e mole, vale segurar a mão antes de regar de novo. Nada de culpa: é o erro mais comum de quem cuida com o coração."
+        ],
+        "fatosUsados": [
+          0,
+          3
+        ]
+      },
+      {
+        "titulo": "Folha marrom e seca: sede",
+        "paragrafos": [
+          "Já a folha marrom e seca conta outra história. Segundo o livro, a planta está com sede e precisa de água ou de mais umidade no ar. É o oposto da folha amarela e mole, e por isso é tão importante olhar com atenção antes de agir.",
+          "O livro não dá número de vezes nem quantidade de água, e de propósito: cada casa, cada vaso e cada planta tem o seu ritmo. Por isso, em vez de decorar regra, o caminho é observar. É o que a gente faz na próxima seção."
+        ],
+        "fatosUsados": [
+          1
+        ]
+      },
+      {
+        "titulo": "Caule comprido e esticado: procura de luz",
+        "paragrafos": [
+          "Quando o caule fica longo, esticado, como se a planta estivesse se esforçando para alcançar alguma coisa, ela está procurando luz. O livro diz que, nesse caso, ela precisa se aproximar da janela.",
+          "É um pedido simples e fácil de atender. Não precisa mexer em rega, nem em adubo: basta mudar a planta de lugar, mais perto da luz. Um passinho resolve, e a planta agradece aos poucos."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "Na dúvida, o teste do dedo",
+        "paragrafos": [
+          "Quando bater a dúvida entre regar ou esperar, o livro sugere um pequeno ritual: pare, respire e faça o Teste do Dedo. Parar e respirar já ajuda, porque a pressa e a ansiedade são parte do problema de quem rega demais.",
+          "Depois, a regra é gentil: regue apenas quando a planta pedir, e quando regar, regue com amor. Algumas plantas pedem menos água ainda. A espada-de-são-jorge, por exemplo, gosta de regas esporádicas, com a terra secando por completo entre uma rega e outra."
+        ],
+        "fatosUsados": [
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "titulo": "Errou? Faz parte da jornada",
+        "paragrafos": [
+          "Se a sua planta já se foi, você está em ótima companhia. O livro conta que todo jardineiro experiente já perdeu plantas. Errar faz parte do caminho, e quem escreve o livro também já passou por isso.",
+          "A diferença está no olhar: quando você vir uma folha amarela, em vez de culpa, o convite é sentir curiosidade. A folha não é uma acusação. É uma conversa, e agora você já sabe começar a responder."
+        ],
+        "fatosUsados": [
+          6
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Folha amarela e mole quer dizer que estou regando de menos?",
+        "resposta": "Segundo o livro, é o contrário: a planta pede menos amor sufocante, ou seja, é excesso de cuidado. Antes de regar de novo, faça o teste do dedo."
+      },
+      {
+        "pergunta": "De quantos em quantos dias devo regar?",
+        "resposta": "O livro não dá um número fixo. Ele pede para regar apenas quando a planta pedir, e para observar os sinais, como a folha amarela e mole ou a folha marrom e seca."
+      },
+      {
+        "pergunta": "Meu caule está comprido e esticado. O que faço?",
+        "resposta": "É sinal de que ela procura luz. O livro diz que a planta precisa se aproximar da janela, então um lugar mais perto da luz costuma ajudar."
+      }
+    ],
+    "conclusao": "Ler os sinais da planta é um jeito de conversar com ela: folha amarela e mole pede menos cuidado, folha marrom e seca pede água ou umidade, caule comprido pede mais luz. Na dúvida, pare, respire e faça o teste do dedo. Regue só quando ela pedir e, quando regar, regue com amor. E se algo der errado, lembre que todo jardineiro experiente já perdeu plantas. Salve este texto para a próxima vez que a dúvida bater e conte para quem também cuida com medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

@@ -1,0 +1,224 @@
+{
+  "dia": "2026-12-08",
+  "palavra": "ECONOMIA",
+  "especie": "Epipremnum aureum",
+  "nome": "Jiboia",
+  "tema": null,
+  "serie": "3 erros",
+  "gancho": "Três erros que fazem a planta morrer e o dinheiro ir embora com ela.",
+  "resumo": "Regar pelo calendário, ignorar a luz e começar por planta difícil são erros caros. O teste do dedo e a rega até sair pelos furos resolvem.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "3 erros que",
+      "linha2": "matam a planta",
+      "linha3": "e gastam seu",
+      "destaque": "dinheiro"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Regar pelo",
+      "linha2": "calendário e não",
+      "destaque": "pela terra",
+      "texto": "A planta não sabe que dia é hoje. Esqueça o toda segunda e deixe a terra dizer a hora.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Planta como",
+      "linha2": "enfeite de",
+      "destaque": "canto escuro",
+      "texto": "Planta é ser vivo e se alimenta de luz. Mudar o vaso de lugar não custa nada.",
+      "nota": "Quase todo mundo começa assim."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Começar por",
+      "linha2": "planta difícil,",
+      "destaque": "como orquídea",
+      "texto": "Avenca e orquídea rara são divas exigentes. Comece por uma que perdoa, como a jiboia.",
+      "nota": "Um passo de cada vez."
+    },
+    {
+      "linha1": "Enfie o dedo",
+      "linha2": "na terra, uns",
+      "destaque": "3 a 5 cm",
+      "texto": "Saiu sujo e úmido? Não regue, espere um ou dois dias. A planta ainda tem reserva.",
+      "dica": "Faça o teste antes de abrir a torneira. Dá para economizar água e planta."
+    },
+    {
+      "linha1": "Hora de regar?",
+      "linha2": "Regue até sair",
+      "destaque": "por baixo",
+      "texto": "Molhe devagar toda a superfície da terra, até a água sair pelos furos do vaso.",
+      "dica": "A jiboia avisa: com muita sede, as folhas murcham e enrolam."
+    },
+    {
+      "tarja": "Mito",
+      "linha1": "Eu tenho",
+      "linha2": "dedo",
+      "destaque": "podre?",
+      "texto": "Não. Dedo verde não é dom, é observação e constância. Você aprende a ler a planta.",
+      "nota": "Você não é uma assassina de plantas."
+    },
+    {
+      "texto": "Cuidar custa menos do que comprar de novo. Salve este post para a próxima rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Esqueça o calendário: a planta não sabe que dia é hoje.",
+      "pagina": 8,
+      "trecho": "Esqueça o calendário! A planta não sabe que dia é hoje.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 8"
+    },
+    {
+      "texto": "Regar demais afoga a raiz, porque ela precisa de oxigênio tanto quanto de água.",
+      "pagina": 8,
+      "trecho": "Regar demais afoga a raiz. As raízes precisam de oxigênio tanto quanto de água.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 8"
+    },
+    {
+      "texto": "Planta não é objeto de decoração: ela é um ser vivo que se alimenta de luz.",
+      "pagina": 6,
+      "trecho": "Plantas não são objetos de decoração. Elas são seres vivos complexos que se alimentam de luz.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 6"
+    },
+    {
+      "texto": "Começar por uma planta exigente, como a orquídea rara, é um erro clássico de quem está começando.",
+      "pagina": 10,
+      "trecho": "Um erro clássico do iniciante é querer começar cultivando uma Avenca ou uma Orquídea rara.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 10"
+    },
+    {
+      "texto": "Teste do dedo: enfie o dedo indicador na terra, uns 3 a 5 cm.",
+      "pagina": 9,
+      "trecho": "Coloque o dedo indicador cerca de 3 a 5 cm para dentro da terra",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 9"
+    },
+    {
+      "texto": "Se o dedo sair sujo e úmido, não regue: a planta ainda tem reserva de água. Espere um ou dois dias.",
+      "pagina": 9,
+      "trecho": "A planta ainda tem reserva de água. Espere um ou dois dias.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 9"
+    },
+    {
+      "texto": "Regue devagar toda a superfície da terra, até a água começar a sair pelos furos de baixo do vaso.",
+      "pagina": 9,
+      "trecho": "Regue devagar toda a superfície da terra até a água começar a sair pelos furos de baixo do vaso.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 9"
+    },
+    {
+      "texto": "Dedo verde não é dom: é observação e constância.",
+      "pagina": 4,
+      "trecho": "O \"Dedo Verde\" nada mais é do que observação e constância.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 4"
+    },
+    {
+      "texto": "A jiboia avisa quando está com muita sede: as folhas murcham e enrolam um pouco.",
+      "pagina": 10,
+      "trecho": "Quando está com muita sede, as folhas murcham e enrolam levemente.",
+      "fonte": "Jardim Lindo com Pouco Dinheiro, p. 10"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fontes": [
+    "Jardim Lindo com Pouco Dinheiro, p. 8",
+    "Jardim Lindo com Pouco Dinheiro, p. 6",
+    "Jardim Lindo com Pouco Dinheiro, p. 10",
+    "Jardim Lindo com Pouco Dinheiro, p. 9",
+    "Jardim Lindo com Pouco Dinheiro, p. 4"
+  ],
+  "materia": {
+    "slug": "jiboia-erros-que-gastam-dinheiro-com-planta",
+    "titulo": "Jiboia: 3 erros que gastam seu dinheiro",
+    "descricao": "Regar pelo calendário, esquecer da luz e começar por planta difícil custam caro. Veja o teste do dedo e como cuidar da jiboia sem gastar à toa, passo a passo.",
+    "introducao": "Se você já levou uma planta linda para casa e, duas semanas depois, ela estava seca, calma. Isso acontece com muita gente, e quase nunca é falta de jeito. Neste texto, a gente conversa sobre três erros comuns que fazem a planta morrer e o dinheiro ir junto, e sobre dois gestos simples que ajudam a acertar. Tudo vem do ebook Jardim Lindo com Pouco Dinheiro, do André, sem receita complicada e sem culpa. Vamos devagar, um passo de cada vez, usando a jiboia como exemplo, que é uma planta muito querida por quem está começando.",
+    "secoes": [
+      {
+        "titulo": "Erro 1: regar pelo calendário",
+        "paragrafos": [
+          "Muita gente segue regras fixas, como regar toda segunda, quarta e sexta. O livro pede para esquecer o calendário, porque a planta não sabe que dia é hoje. Quem manda é a terra, e não a folhinha da parede.",
+          "Quando a rega vem por hábito, o excesso é o risco. Regar demais afoga a raiz, já que as raízes precisam de oxigênio tanto quanto de água. Ou seja, o excesso de carinho pode ser pior do que o esquecimento."
+        ],
+        "fatosUsados": [
+          0,
+          1
+        ]
+      },
+      {
+        "titulo": "Erro 2: tratar a planta como enfeite",
+        "paragrafos": [
+          "É comum olhar para um canto vazio da sala e pensar que um verde ficaria bonito ali. O livro avisa: plantas não são objetos de decoração. Elas são seres vivos que se alimentam de luz.",
+          "Por isso, antes de comprar, vale pensar no lugar onde ela vai ficar. Mudar o vaso de lugar não custa nada e pode fazer toda a diferença para a sua jiboia."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "Erro 3: começar por planta exigente",
+        "paragrafos": [
+          "Outro erro clássico de quem está começando é querer cultivar logo uma orquídea rara ou uma avenca. O livro chama essas plantas de divas exigentes.",
+          "A jiboia é uma escolha mais gentil para começar. Quando ela está com muita sede, as folhas murcham e enrolam um pouco. É o jeito dela de avisar, e isso ajuda muito quem ainda está aprendendo a ler os sinais."
+        ],
+        "fatosUsados": [
+          3,
+          8
+        ]
+      },
+      {
+        "titulo": "O teste do dedo, passo a passo",
+        "paragrafos": [
+          "Antes de abrir a torneira, enfie o dedo indicador na terra, uns 3 a 5 cm. Se o dedo sair sujo e úmido, não regue. A planta ainda tem reserva de água, então espere um ou dois dias.",
+          "Na hora de regar, vá devagar. Molhe toda a superfície da terra até a água começar a sair pelos furos de baixo do vaso. Assim a rega alcança a raiz, e não só o topo."
+        ],
+        "fatosUsados": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "titulo": "Dedo podre existe?",
+        "paragrafos": [
+          "Muita gente decreta que tem dedo podre. O André explica que o dedo verde não é dom nem mágica. É observação e constância.",
+          "Quem parece ter o toque especial só aprendeu a ler os sinais da planta. Você também aprende, com o tempo e com paciência."
+        ],
+        "fatosUsados": [
+          7
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar a jiboia?",
+        "resposta": "O livro não dá um número fixo, de propósito: ele pede para esquecer o calendário. Use o teste do dedo e regue quando a terra estiver seca."
+      },
+      {
+        "pergunta": "Como sei que a jiboia está com sede?",
+        "resposta": "As folhas murcham e enrolam um pouco. Faça o teste do dedo antes de regar para ter certeza."
+      },
+      {
+        "pergunta": "Eu tenho dedo podre?",
+        "resposta": "Não. O dedo verde é observação e constância, e qualquer pessoa aprende com calma."
+      }
+    ],
+    "conclusao": "Cuidar bem de uma planta é mais barato do que comprar outra, e começa com atenção, não com sorte. Faça o teste do dedo, regue até a água sair pelos furos e escolha o lugar certo para o vaso. Errar faz parte, e cada tentativa ensina um pouco. Salve este texto para a próxima dúvida e conte para quem também tem medo de matar planta. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

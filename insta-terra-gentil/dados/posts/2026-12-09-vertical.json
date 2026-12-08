@@ -1,0 +1,220 @@
+{
+  "dia": "2026-12-09",
+  "palavra": "VERTICAL",
+  "especie": "Epipremnum aureum",
+  "nome": "Jiboia",
+  "tema": "jardim-vertical",
+  "serie": "3 erros",
+  "gancho": "3 erros de rega que molham a parede e não ajudam a planta do jardim vertical.",
+  "resumo": "Três erros ao regar o jardim vertical e dois jeitos gentis de acertar: o gole lento e a rega na pia.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "3 erros ao regar",
+      "linha2": "o jardim na",
+      "linha3": "parede",
+      "destaque": "sem bagunça"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Jogar a água",
+      "linha2": "de uma só",
+      "destaque": "vez",
+      "texto": "Terra seca cria canais e a água passa direto. Por isso, nada de despejar tudo de uma vez no vaso.",
+      "nota": "Calma, é um erro comum."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Mirar o jato",
+      "linha2": "na",
+      "destaque": "parede",
+      "texto": "Com o borrifador de pressão você controla o jato. Mire na terra, não na parede.",
+      "nota": "Pontaria se aprende."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Vaso sem",
+      "linha2": "furos de",
+      "destaque": "drenagem",
+      "texto": "Sem furos a água acumula e a raiz apodrece. Todo vaso na parede precisa deles.",
+      "nota": "Um furinho salva a planta."
+    },
+    {
+      "linha1": "Regue como",
+      "linha2": "se fosse",
+      "destaque": "chá quente",
+      "texto": "Um pouquinho, espere absorver, mais um pouquinho. É o gole lento, ideal para regar na parede.",
+      "dica": "Nunca jogue a água de uma vez só."
+    },
+    {
+      "linha1": "Quer regar sem",
+      "linha2": "sujeira? Leve à",
+      "destaque": "pia",
+      "texto": "Tire o vaso da parede, regue até sair pelos furos, deixe escorrer 15 minutos e volte para a parede.",
+      "dica": "O ideal é fazer isso no fim de semana."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Folha da jiboia",
+      "linha2": "murcha é",
+      "destaque": "sede",
+      "texto": "Deu água? Em duas horas ela levanta. A jiboia avisa quando precisa, é só olhar para ela.",
+      "nota": "Ela conversa com você."
+    },
+    {
+      "texto": "Regar na parede é questão de técnica e paciência. Salve este post para a hora da rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Terra seca cria canais e a água passa direto. Por isso, nunca jogue água de uma vez só no vaso da parede.",
+      "pagina": 14,
+      "trecho": "nunca jogue água de uma vez. Terra seca cria canais, água passa direto",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 14"
+    },
+    {
+      "texto": "O gole lento: regar como quem serve chá quente. Um pouquinho, espera absorver, mais um pouquinho.",
+      "pagina": 14,
+      "trecho": "Regue como chá quente: pouquinho, espera absorver, mais pouquinho",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 14"
+    },
+    {
+      "texto": "Técnica delivery: tirar os vasos da parede, levar à pia, tanque ou box, regar bastante até sair pelos furos, deixar escorrer 15 minutos e voltar para a parede. O ideal é fazer no fim de semana.",
+      "pagina": 14,
+      "trecho": "regue abundantemente até sair pelos furos, deixe escorrer 15 minutos, volte para parede",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 14"
+    },
+    {
+      "texto": "Com o borrifador de pressão você controla o jato: mire na terra, não na parede.",
+      "pagina": 14,
+      "trecho": "Controla o jato, mire na terra, não na parede",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 14"
+    },
+    {
+      "texto": "Vasos autoirrigáveis são fechados embaixo e têm reservatório interno: a água nunca pinga e não faz sujeira.",
+      "pagina": 14,
+      "trecho": "São fechados embaixo, têm reservatório interno. Zero sujeira, a água nunca pinga.",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 14"
+    },
+    {
+      "texto": "Todo vaso precisa de furos de drenagem, para a água não acumular e a raiz não apodrecer.",
+      "pagina": 11,
+      "trecho": "furos de drenagem adequados para evitar o acúmulo de água e o apodrecimento das raízes",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 11"
+    },
+    {
+      "texto": "Jiboia comunica: folha murcha é sede. Deu água, em duas horas ela levanta.",
+      "pagina": 12,
+      "trecho": "Folhas murchas = sede. Deu água? Em duas horas ela levanta.",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 12"
+    },
+    {
+      "texto": "Transformar a culpa em curiosidade é o segredo para uma parede verde linda e saudável.",
+      "pagina": 23,
+      "trecho": "Transformar a culpa em curiosidade é o segredo para ter uma parede verde linda e saudável.",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 23"
+    },
+    {
+      "texto": "Regar um vaso na parede leva segundos.",
+      "pagina": 4,
+      "trecho": "Regar um vaso na parede leva segundos.",
+      "fonte": "Jardim Vertical: Seu Novo Quintal na Parede, p. 4"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "fontes": [
+    "Jardim Vertical: Seu Novo Quintal na Parede, p. 14",
+    "Jardim Vertical: Seu Novo Quintal na Parede, p. 11",
+    "Jardim Vertical: Seu Novo Quintal na Parede, p. 12"
+  ],
+  "materia": {
+    "slug": "jardim-vertical-como-regar-sem-molhar-o-sofa",
+    "titulo": "Jardim vertical: como regar sem molhar o sofá",
+    "descricao": "Medo de molhar o sofá ao regar o jardim vertical? Veja o gole lento, a técnica delivery e o borrifador de pressão, do jeito gentil do André, sem bagunça.",
+    "introducao": "Se você tem um jardim vertical em casa, ou está pensando em ter, provavelmente já sentiu aquele frio na barriga na hora de regar. O medo de molhar o chão de taco, o tapete ou o sofá é real, e o André diz isso no ebook: esse medo é compreensível. A boa notícia é que a solução não é mágica. É técnica e paciência. Neste texto, a gente conversa sobre três erros comuns de rega na parede, mostra dois jeitos simples de acertar e explica o que fazer quando a planta pede água. Tudo com calma, sem culpa e sem equipamento complicado. Quem já perdeu planta sabe como dói, então vamos devagar, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que jogar a água de uma vez dá errado",
+        "paragrafos": [
+          "Quando a terra do vaso está bem seca, ela não recebe água como a gente imagina. O livro explica que terra seca cria canais, e a água passa direto. Ou seja, você despeja um copo inteiro, a água corre por esses caminhos, escorre para fora e quase nada é aproveitado. Além de não ajudar a planta, ainda dá bagunça na parede e no chão.",
+          "Por isso o conselho é simples: nunca jogue a água de uma vez só no vaso que está na parede. Dá para fazer melhor, e é mais fácil do que parece."
+        ],
+        "fatosUsados": [
+          0
+        ]
+      },
+      {
+        "titulo": "Mirar o jato na parede é outro tropeço",
+        "paragrafos": [
+          "Quem usa borrifador de pressão, aquele que a gente bombeia para dar força, tem uma vantagem: controla o jato. O truque é mirar na terra, não na parede. Parece detalhe, mas é aí que mora a diferença entre uma rega limpa e uma parede escorrendo.",
+          "O ebook lembra ainda que, muitas vezes, a planta precisa de umidade, e não de um copo de água. Com o jato bem dirigido, você leva a água para onde ela serve, que é a terra."
+        ],
+        "fatosUsados": [
+          3
+        ]
+      },
+      {
+        "titulo": "Vaso sem furo de drenagem",
+        "paragrafos": [
+          "Nenhuma técnica de rega funciona se a água não tem para onde ir. O livro pede que cada vaso tenha furos de drenagem adequados, justamente para evitar o acúmulo de água e o apodrecimento das raízes. Isso vale para vasos de plástico, para recipientes reciclados e para qualquer objeto que você transforme em vaso.",
+          "Se o seu vaso bonito não tem furo, vale a pena resolver isso antes de pensar em regar. Um furinho a mais pode salvar a planta, e a gente faz isso sem culpa, porque ninguém nasce sabendo."
+        ],
+        "fatosUsados": [
+          5
+        ]
+      },
+      {
+        "titulo": "O gole lento e a técnica delivery",
+        "paragrafos": [
+          "Para regar sem bagunça, o André ensina o gole lento. A ideia é regar como quem serve chá quente: um pouquinho, espera absorver, mais um pouquinho. Assim a terra vai recebendo a água com calma, em vez de deixá-la escapar.",
+          "Outro jeito é a técnica delivery. Você tira os vasos da parede, leva para o tanque, a pia ou o box, rega abundantemente até a água sair pelos furos, deixa escorrer por 15 minutos e só então volta com eles para a parede. O livro diz que o ideal é fazer isso no fim de semana, quando há mais tempo.",
+          "E se você prefere não mexer nos vasos, existem os vasos autoirrigáveis. Eles são fechados embaixo e têm um reservatório interno. O livro garante que a água nunca pinga e que não faz sujeira."
+        ],
+        "fatosUsados": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "titulo": "Como saber se a planta está com sede",
+        "paragrafos": [
+          "A jiboia é uma boa professora nesse assunto, porque ela comunica. Quando as folhas ficam murchas, é sinal de sede. Deu água? Em duas horas ela levanta. Isso ajuda muito quem tem medo de errar, porque a planta mostra o que está acontecendo.",
+          "O mais importante é não se cobrar. O próprio André conta que errar faz parte e que todo jardineiro já perdeu plantas no caminho. Quando algo der errado, a dica é transformar a culpa em curiosidade e perguntar o que a planta está tentando dizer. E o melhor: regar um vaso na parede leva segundos, então cabe na rotina."
+        ],
+        "fatosUsados": [
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar o jardim vertical?",
+        "resposta": "O livro não dá um número fixo de regas por semana. Ele ensina a técnica: o gole lento, o borrifador mirado na terra e a rega na pia. Observe as plantas, como a jiboia, que avisa com a folha murcha quando precisa de água."
+      },
+      {
+        "pergunta": "Como regar o jardim vertical sem molhar o sofá?",
+        "resposta": "Você pode tirar os vasos da parede e regar na pia, no tanque ou no box, deixando escorrer 15 minutos antes de voltar com eles. Também dá para usar vasos autoirrigáveis, que são fechados embaixo e não pingam."
+      },
+      {
+        "pergunta": "Posso usar um borrifador de pressão?",
+        "resposta": "Pode. Ele ajuda a controlar o jato. O livro pede para mirar na terra, e não na parede, e lembra que muitas vezes a planta precisa de umidade, e não de um copo de água."
+      }
+    ],
+    "conclusao": "Regar o jardim vertical sem bagunça é questão de técnica e de paciência, e o André garante que você chega lá. Evite jogar a água de uma vez, mire na terra e confira os furos de drenagem. Use o gole lento ou leve os vasos até a pia no fim de semana. Se a folha murchar, dê água e observe: a jiboia costuma levantar em duas horas. Salve este texto para a próxima rega e conte para quem também tem medo de molhar o sofá. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

@@ -1,0 +1,205 @@
+{
+  "dia": "2026-12-10",
+  "palavra": "TERAPIA",
+  "especie": "Spathiphyllum wallisii",
+  "nome": "Lírio da Paz",
+  "tema": null,
+  "serie": "Socorro",
+  "gancho": "O lírio da paz desmaiou? Calma, ele está só pedindo água e vai se recuperar.",
+  "resumo": "O que fazer quando o lírio da paz murcha de repente: conferir a terra com o dedo, regar e esperar a recuperação, sem encharcar.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "Lírio da paz",
+      "linha2": "desmaiou?",
+      "linha3": "Calma, ele só",
+      "destaque": "pede água"
+    },
+    {
+      "tarja": "Socorro",
+      "linha1": "Folhas caídas",
+      "linha2": "de repente",
+      "destaque": "não é fim",
+      "texto": "Quando está com sede, o lírio da paz desmaia de forma dramática. É o jeito dele de avisar você.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Socorro",
+      "linha1": "Ele fala",
+      "linha2": "claro o que",
+      "destaque": "precisa",
+      "texto": "O recado do lírio desmaiado é: preciso de cuidado, mas vou me recuperar.",
+      "nota": "Ele só levantou a mão."
+    },
+    {
+      "tarja": "Socorro",
+      "linha1": "Antes de regar,",
+      "linha2": "confira a",
+      "destaque": "terra",
+      "texto": "Dedo sujo e úmido? Espere. Apressar as coisas raramente traz bons resultados.",
+      "nota": "Esperar também é cuidar."
+    },
+    {
+      "linha1": "Enfie o dedo",
+      "linha2": "na terra até a",
+      "destaque": "segunda falange",
+      "texto": "Sentiu a camada de cima seca ao toque? Então é hora de regar o seu lírio da paz.",
+      "dica": "Terra úmida e dedo sujo? Espere mais um pouco antes de regar."
+    },
+    {
+      "linha1": "Regue e",
+      "linha2": "deixe a terra",
+      "destaque": "úmida",
+      "texto": "Mantenha a terra úmida, mas nunca encharcada. Depois de regar, ele se levanta de novo.",
+      "dica": "Observe a recuperação com calma. Ela mostra que a fragilidade passa."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Sol direto",
+      "linha2": "também",
+      "destaque": "machuca",
+      "texto": "Ele prefere luz indireta brilhante. O sol direto pode queimar as folhas.",
+      "nota": "Claridade suave basta."
+    },
+    {
+      "texto": "Ele avisa quando precisa de você. Salve este post para o próximo susto.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Quando está com sede, o lírio da paz desmaia de forma dramática. É o jeito dele de pedir o que precisa.",
+      "pagina": 7,
+      "trecho": "Quando está com sede, ele desmaia dramaticamente",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 7"
+    },
+    {
+      "texto": "Depois de receber água, ele se levanta de novo. A fragilidade passa e a recuperação é possível.",
+      "pagina": 7,
+      "trecho": "Após receber água, ele se levanta majestosamente",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 7"
+    },
+    {
+      "texto": "Regue quando a camada de cima da terra estiver seca ao toque.",
+      "pagina": 7,
+      "trecho": "Regue quando a camada superior do solo estiver seca ao toque",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 7"
+    },
+    {
+      "texto": "Mantenha a terra úmida, mas nunca encharcada.",
+      "pagina": 7,
+      "trecho": "Mantenha o solo úmido, mas nunca encharcado",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 7"
+    },
+    {
+      "texto": "Teste do dedo: enfie o dedo na terra até a segunda falange para sentir se ela está úmida.",
+      "pagina": 19,
+      "trecho": "Enfie o dedo na terra até a segunda falange",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 19"
+    },
+    {
+      "texto": "Dedo sujo e úmido? Espere. Apressar as coisas raramente traz bons resultados.",
+      "pagina": 19,
+      "trecho": "Dedo sujo e úmido? Espere.",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 19"
+    },
+    {
+      "texto": "Um lírio da paz desmaiado diz que precisa de cuidado, mas que vai se recuperar.",
+      "pagina": 22,
+      "trecho": "Preciso de cuidado, mas vou me recuperar.",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 22"
+    },
+    {
+      "texto": "Ele prefere luz indireta brilhante. O sol direto pode queimar as folhas.",
+      "pagina": 7,
+      "trecho": "Evite a exposição direta ao sol, que pode queimar suas folhas",
+      "fonte": "Jardim Terapêutico: Plantas que Curam, p. 7"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fontes": [
+    "Jardim Terapêutico: Plantas que Curam, p. 7",
+    "Jardim Terapêutico: Plantas que Curam, p. 19",
+    "Jardim Terapêutico: Plantas que Curam, p. 22"
+  ],
+  "materia": {
+    "slug": "lirio-da-paz-desmaiou-o-que-fazer",
+    "titulo": "Lírio da paz desmaiou: o que fazer",
+    "descricao": "O lírio da paz murchou de repente? Calma, ele está pedindo água mesmo e costuma se recuperar. Veja como conferir a terra com o dedo e regar do jeito certo.",
+    "introducao": "Você olha para o lírio da paz e ele está com as folhas caídas, como se tivesse desistido. O coração aperta, né? Respire. Esse susto é muito comum, e quase sempre tem solução simples. O lírio da paz é uma planta que fala claro: quando precisa de algo, ele mostra. Neste texto, a gente conversa sobre o que esse desmaio quer dizer, como conferir a terra com o dedo e como regar sem exagero. Tudo com base no ebook do André, sem pressa e sem culpa. Quem já perdeu planta sabe como dói, e é justamente por isso que vale ir com calma, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que o lírio da paz desmaia",
+        "paragrafos": [
+          "O lírio da paz não esconde o que sente. Segundo o livro, quando está com sede, ele desmaia de forma dramática. As folhas caem e a planta parece sem vida, mas na verdade ela está fazendo o que sabe fazer de melhor: avisar você.",
+          "Isso é uma boa notícia, porque você não precisa adivinhar. A planta mostra o sinal na hora. O livro ainda lembra que esse comportamento ensina a gente a ler sinais, tanto das plantas quanto de nós mesmos. Então, se o seu lírio desmaiou, não se culpe. Ele só levantou a mão e pediu ajuda."
+        ],
+        "fatosUsados": [
+          0,
+          6
+        ]
+      },
+      {
+        "titulo": "Será que é sede mesmo? O teste do dedo",
+        "paragrafos": [
+          "Antes de sair regando, vale conferir a terra. O ebook ensina o teste do dedo: enfie o dedo na terra até a segunda falange. Esse gesto simples mostra como está a umidade lá dentro, e não só na superfície.",
+          "Se o dedo sair sujo e úmido, espere. O livro lembra que apressar as coisas raramente traz bons resultados, e isso vale para a rega também. Se a camada de cima estiver seca ao toque, aí sim é hora de regar. É um teste rápido, e com o tempo você aprende o ritmo da sua planta."
+        ],
+        "fatosUsados": [
+          4,
+          5,
+          2
+        ]
+      },
+      {
+        "titulo": "Como regar e o que esperar depois",
+        "paragrafos": [
+          "O livro pede para manter a terra úmida, mas nunca encharcada. Ou seja, o objetivo não é deixar a planta nadando. É molhar a terra com atenção e observar como a planta responde.",
+          "A parte mais bonita vem depois: após receber água, o lírio da paz se levanta de novo. Segundo o ebook, isso mostra que os momentos de fragilidade não são permanentes e que a recuperação é possível. Então, depois de regar, dê um tempo e observe. A resposta costuma vir."
+        ],
+        "fatosUsados": [
+          3,
+          1
+        ]
+      },
+      {
+        "titulo": "E a luz? Um cuidado que ajuda",
+        "paragrafos": [
+          "Além da rega, a luz também faz parte do bem-estar do lírio da paz. O livro diz que ele prefere luz indireta brilhante. O sol direto deve ser evitado, porque pode queimar as folhas.",
+          "Se você tem um cantinho claro, mas sem sol batendo direto na planta, provavelmente está no caminho certo. Não precisa de nada complicado. É só escolher um lugar com claridade suave e deixar a planta em paz."
+        ],
+        "fatosUsados": [
+          7
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar o lírio da paz?",
+        "resposta": "O livro não dá um número fixo de vezes. Ele pede para regar quando a camada de cima da terra estiver seca ao toque, e para manter a terra úmida, mas nunca encharcada. Use o teste do dedo para decidir."
+      },
+      {
+        "pergunta": "Depois de regar, em quanto tempo ele levanta?",
+        "resposta": "O livro não informa um prazo. Ele diz apenas que, após receber água, o lírio da paz se levanta de novo. Observe a planta com calma e confie na recuperação."
+      },
+      {
+        "pergunta": "Desmaiar significa que a planta está morrendo?",
+        "resposta": "Não necessariamente. Segundo o ebook, o desmaio é o jeito de ele avisar que precisa de cuidado, e a mensagem é que ele vai se recuperar."
+      }
+    ],
+    "conclusao": "Quando o lírio da paz desmaia, ele não está desistindo, está pedindo ajuda. Faça o teste do dedo, regue se a terra estiver seca, mantenha a terra úmida sem encharcar e dê um tempinho para ele se levantar. Cuidar de planta é também aprender a ouvir os sinais, e você já está fazendo isso só por estar aqui. Salve este texto para a próxima vez que o susto bater e conte para quem também cuida de planta com medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

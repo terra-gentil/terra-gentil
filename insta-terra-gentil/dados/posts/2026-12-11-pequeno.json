@@ -1,0 +1,228 @@
+{
+  "dia": "2026-12-11",
+  "palavra": "PEQUENO",
+  "especie": "Epipremnum aureum",
+  "nome": "Jiboia",
+  "tema": "regar",
+  "serie": "3 erros",
+  "gancho": "A raiz precisa respirar: o vaso bonito sem furo e a rega só de superfície afogam a planta de apartamento.",
+  "resumo": "Três erros de rega em apartamento e dois gestos simples: a rega de pia e o teste do peso do vaso.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "A raiz precisa",
+      "linha2": "respirar, não",
+      "linha3": "se",
+      "destaque": "afogar"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Plantar direto",
+      "linha2": "no cachepô",
+      "destaque": "sem furo",
+      "texto": "O vaso decorativo é lindo, mas perigoso se usado errado. Deixe a planta no vaso de plástico com furos.",
+      "nota": "O feio e funcional protege."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Água sem",
+      "linha2": "ter para onde",
+      "destaque": "sair",
+      "texto": "A terra vira lama compacta e a raiz apodrece. O livro diz que é a causa número 1 de morte de planta em casa.",
+      "nota": "Quase todo mundo já passou por isso."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Um copinho",
+      "linha2": "de água que",
+      "destaque": "não chega",
+      "texto": "Muitas vezes a água nem chega nas raízes do fundo. Molhar só em cima não basta.",
+      "nota": "Calma, tem um jeito simples."
+    },
+    {
+      "linha1": "Leve a planta",
+      "linha2": "até a",
+      "destaque": "pia",
+      "texto": "Leve a planta até a água, e não a água até a planta. Molhe com vontade, até sair pelos furos de baixo.",
+      "dica": "Na pia, você tem certeza de que ela bebeu bem."
+    },
+    {
+      "linha1": "Deixe escorrer",
+      "linha2": "e então",
+      "destaque": "devolva",
+      "texto": "Quando parar de pingar, seque o fundo do vaso com um pano e devolva para o lugar decorativo.",
+      "dica": "Sem molhar o tapete nem o móvel de madeira."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Vaso pesado?",
+      "linha2": "Terra",
+      "destaque": "molhada",
+      "texto": "Em vaso pequeno ou no alto, levante: pesado é terra molhada, leve é planta com sede. O dedo também ajuda.",
+      "nota": "Esqueça o calendário."
+    },
+    {
+      "texto": "Dê saída para a água e a raiz agradece. Salve este post para a próxima rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Nunca plante direto no vaso decorativo sem furos. O cachepô é lindo, mas perigoso se usado do jeito errado.",
+      "pagina": 7,
+      "trecho": "Nunca plante diretamente no cachepô sem furos",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 7"
+    },
+    {
+      "texto": "A raiz respira como um pulmão. Se a água não tem para onde sair, a terra vira uma lama compacta e a raiz apodrece.",
+      "pagina": 7,
+      "trecho": "A raiz funciona como um pulmão. Se você rega demais e a água não tem para onde sair, a terra vira uma lama compacta",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 7"
+    },
+    {
+      "texto": "O excesso de água sem saída é a causa número 1 de morte de plantas em casa.",
+      "pagina": 7,
+      "trecho": "É a causa número 1 de morte de plantas em casa.",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 7"
+    },
+    {
+      "texto": "Para regar em apartamento sem molhar o tapete, leve a planta até a água e não a água até a planta.",
+      "pagina": 8,
+      "trecho": "leve a planta até a água, não a água até a planta",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 8"
+    },
+    {
+      "texto": "Na pia, molhe a terra toda com vontade, até a água sair em abundância pelos furos de baixo.",
+      "pagina": 8,
+      "trecho": "Molhe com vontade, até ver a água saindo abundantemente pelos furos de baixo",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 8"
+    },
+    {
+      "texto": "Quando o vaso parar de pingar, seque o fundo com um pano e devolva para o lugar decorativo.",
+      "pagina": 8,
+      "trecho": "Quando parar de pingar, seque o fundo do vaso com um pano e devolva-o para o lugar decorativo",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 8"
+    },
+    {
+      "texto": "Um copinho de água jogado por cima muitas vezes nem chega nas raízes do fundo.",
+      "pagina": 8,
+      "trecho": "Muitas vezes, jogamos um copinho de água na planta e a água nem chega nas raízes do fundo",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 8"
+    },
+    {
+      "texto": "Na pia você tem certeza de que a planta bebeu bem.",
+      "pagina": 8,
+      "trecho": "Na pia, você tem certeza que ela bebeu bem",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 8"
+    },
+    {
+      "texto": "Teste do dedo: se o dedo sair sujo ou úmido, com terra grudada, não regue e espere mais um ou dois dias.",
+      "pagina": 16,
+      "trecho": "Saiu sujo/úmido? A terra grudou no dedo? Não regue. Espere mais um ou dois dias.",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 16"
+    },
+    {
+      "texto": "Em vaso pequeno ou no alto, levante o vaso: pesado é terra molhada, leve é planta com sede.",
+      "pagina": 16,
+      "trecho": "Vaso pesado = Terra molhada Vaso leve = Planta com sede",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 16"
+    },
+    {
+      "texto": "A jiboia perdoa se você esquecer de regar por uns dias.",
+      "pagina": 6,
+      "trecho": "Ela perdoa se você esquecer de regar por uns dias",
+      "fonte": "Jardim Pequeno, Amor Gigante, p. 6"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "fontes": [
+    "Jardim Pequeno, Amor Gigante, p. 7",
+    "Jardim Pequeno, Amor Gigante, p. 8",
+    "Jardim Pequeno, Amor Gigante, p. 16"
+  ],
+  "materia": {
+    "slug": "jiboia-em-apartamento-como-regar-na-pia",
+    "titulo": "Jiboia em apartamento: como regar na pia",
+    "descricao": "Vaso bonito sem furo e rega de copinho afogam a planta de apartamento. Veja a rega de pia, o teste do dedo e o teste do peso, em passos simples e sem culpa.",
+    "introducao": "Se você mora em apartamento e já perdeu uma planta, respire. Na maioria das vezes não foi falta de amor, foi a água que não tinha para onde ir. Neste texto, a gente conversa sobre três erros comuns de rega em espaço pequeno e sobre um jeito simples de acertar: a rega de pia. Tudo com base no ebook Jardim Pequeno, Amor Gigante, do André, sem receita complicada. Quem já passou por isso sabe como dói, e é por isso que vale ir com calma, um gesto de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que a raiz precisa respirar",
+        "paragrafos": [
+          "A gente costuma pensar que a raiz só serve para beber água. O livro conta que ela também precisa respirar oxigênio, e compara a raiz a um pulmão. Pense em como seria ficar o dia inteiro com o ar preso. É mais ou menos o que acontece com a planta quando a água fica parada.",
+          "Se você rega demais e a água não tem para onde sair, a terra vira uma lama compacta. O ar é expulso e a raiz acaba apodrecendo. O livro diz que esse é o erro número 1 de morte de plantas em casa. Então, se você já passou por isso, saiba que é um tropeço muito comum e que tem conserto: o segredo é dar saída para a água."
+        ],
+        "fatosUsados": [
+          1,
+          2
+        ]
+      },
+      {
+        "titulo": "O vaso bonito sem furo pode ser uma armadilha",
+        "paragrafos": [
+          "Todo mundo gosta de um vaso decorativo. O cachepô, aquele de cerâmica, cimento ou cestaria, é lindo. Só que ele não tem furos, e por isso o livro o chama de perigoso quando usado do jeito errado. A regra do André é direta: nunca plante diretamente no cachepô sem furos.",
+          "O caminho é manter a planta no vaso de plástico, aquele mais simples, com furinhos embaixo, e colocar o conjunto dentro do cachepô. Assim você ganha a beleza na decoração e a água tem por onde sair. Pode parecer um pouquinho de trabalho extra, mas é um cuidado que protege a sua jiboia ou qualquer outra planta que more com você."
+        ],
+        "fatosUsados": [
+          0
+        ]
+      },
+      {
+        "titulo": "Como fazer a rega de pia, passo a passo",
+        "paragrafos": [
+          "Muita gente tem medo de regar na sala e molhar o tapete ou o móvel de madeira. A solução do livro é simples: leve a planta até a água, e não a água até a planta. Pegue os vasos pequenos e leve para a pia da cozinha ou para o tanque.",
+          "Depois, molhe com vontade toda a terra, até ver a água saindo pelos furos de baixo. Deixe o vaso escorrendo ali mesmo. Quando parar de pingar, seque o fundo com um pano e devolva a planta para o lugar decorativo. É só isso.",
+          "O melhor desse jeito é a tranquilidade. Na pia, você tem certeza de que a planta bebeu bem. Muitas vezes, quando jogamos só um copinho de água, a água nem chega nas raízes do fundo. Com a rega de pia, a terra toda fica úmida, e não apenas a superfície."
+        ],
+        "fatosUsados": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "titulo": "Como saber a hora certa de regar",
+        "paragrafos": [
+          "Agora você já sabe regar bem. Falta saber quando. O livro pede para esquecer o calendário, porque o clima muda e, em apartamento, as condições variam ainda mais. Quem manda é a terra. Enfie o dedo indicador na terra do vaso e olhe o resultado.",
+          "Se o dedo saiu sujo ou úmido, com terra grudada, não regue. Espere mais um ou dois dias. Para vasos pequenos ou colocados no alto, existe um teste ainda mais fácil: levante o vaso. Vaso pesado quer dizer terra molhada. Vaso leve quer dizer planta com sede."
+        ],
+        "fatosUsados": [
+          8,
+          9
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar a planta do apartamento?",
+        "resposta": "O livro não dá um número fixo. Ele pede para esquecer o calendário e usar o teste do dedo ou o teste do peso do vaso. Regue só quando a terra estiver seca, até a água sair pelos furos."
+      },
+      {
+        "pergunta": "Posso deixar a planta dentro do cachepô?",
+        "resposta": "Pode, desde que ela continue no vaso de plástico com furos. O livro manda nunca plantar diretamente no cachepô sem furos e usá-lo só por fora, como roupa do vaso."
+      },
+      {
+        "pergunta": "A jiboia morre se eu esquecer de regar?",
+        "resposta": "O livro conta que ela perdoa se você esquecer de regar por uns dias. O risco maior é o contrário: a água sem saída."
+      }
+    ],
+    "conclusao": "Regar bem em apartamento é menos sobre carinho em excesso e mais sobre dar saída para a água. Mantenha a planta no vaso com furos, leve até a pia, molhe a terra toda, deixe escorrer e devolva ao lugar. Para saber a hora, use o dedo ou levante o vaso. Salve este texto para a próxima vez que a dúvida bater e conte para quem também tem medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

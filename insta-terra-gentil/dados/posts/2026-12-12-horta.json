@@ -1,0 +1,199 @@
+{
+  "dia": "2026-12-12",
+  "palavra": "HORTA",
+  "especie": "Petroselinum crispum",
+  "nome": "Salsinha",
+  "tema": "horta",
+  "serie": "Mito ou verdade",
+  "gancho": "Três mitos que fazem você desistir da horta de temperos antes de começar.",
+  "resumo": "Três mitos sobre horta em apartamento (espaço, trabalho e preço) e dois passos simples para começar com salsinha.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Horta",
+      "linha1": "3 mitos que",
+      "linha2": "impedem a sua",
+      "linha3": "horta de",
+      "destaque": "começar"
+    },
+    {
+      "tarja": "Mito 1",
+      "linha1": "Preciso de",
+      "linha2": "muito",
+      "destaque": "espaço",
+      "texto": "Um vaso de salsinha saudável pede só 15 cm de diâmetro. Cabe um prato? Cabe tempero.",
+      "nota": "Um cantinho já basta."
+    },
+    {
+      "tarja": "Mito 2",
+      "linha1": "Dá muito",
+      "linha2": "trabalho",
+      "destaque": "mesmo?",
+      "texto": "Temperos são plantas rústicas. Cinco minutos por dia, o tempo do seu café, é o que a horta pede.",
+      "nota": "É uma pausa boa."
+    },
+    {
+      "tarja": "Mito 3",
+      "linha1": "Vai ficar",
+      "linha2": "muito",
+      "destaque": "caro",
+      "texto": "Pense no que você gasta com tempero toda semana. Um vasinho que dá folhas por meses custa bem menos.",
+      "nota": "A conta fecha a seu favor."
+    },
+    {
+      "linha1": "Escolha um vaso",
+      "linha2": "que tenha",
+      "destaque": "furo embaixo",
+      "texto": "Sem furo, a raiz apodrece. Pode ser lata ou pote reaproveitado, mas fure o fundo.",
+      "dica": "Comece com muda já formada. Semente pede paciência e pode desanimar."
+    },
+    {
+      "linha1": "Regue com o",
+      "linha2": "teste do",
+      "destaque": "dedo",
+      "texto": "Enfie o dedo na terra. Seca, regue. Úmida, espere.",
+      "dica": "Deixe a terra dizer a hora. Calendário fixo não precisa."
+    },
+    {
+      "tarja": "Verdade",
+      "linha1": "Salsinha",
+      "linha2": "perdoa",
+      "destaque": "iniciante",
+      "texto": "Por ser rústica, o tempero aguenta o seu começo. Errar um pouco faz parte.",
+      "nota": "Calma, ninguém nasce sabendo."
+    },
+    {
+      "texto": "Comece pequeno, com um vaso e uma muda. Salve este post para o dia em que o medo voltar.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Um vaso de salsinha saudável cabe em pouco espaço: 15 cm de diâmetro bastam. Quem tem lugar para um prato na varanda tem lugar para temperos.",
+      "pagina": 4,
+      "trecho": "Um vaso de salsinha saudável precisa de apenas 15 cm de diâmetro",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 4"
+    },
+    {
+      "texto": "Temperos são plantas rústicas e não pedem muito: cinco minutos por dia, o tempo do café, é o que a horta pede.",
+      "pagina": 4,
+      "trecho": "Temperos são plantas rústicas.",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 4"
+    },
+    {
+      "texto": "Um vasinho que dá folhas por meses custa bem menos do que comprar tempero toda semana.",
+      "pagina": 4,
+      "trecho": "Um vasinho que te dá folhas por meses custa muito menos",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 4"
+    },
+    {
+      "texto": "Todo vaso precisa ter furos embaixo. Sem furo, a raiz apodrece.",
+      "pagina": 16,
+      "trecho": "TEM que ter furos embaixo. Sem furo = raiz apodrecida.",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 16"
+    },
+    {
+      "texto": "Para começar, escolha mudas já formadas. Semente pede paciência e pode desanimar no início.",
+      "pagina": 16,
+      "trecho": "Comece com mudas já formadas",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 16"
+    },
+    {
+      "texto": "Na salsinha, use o teste do dedo: enfie o dedo na terra. Seca, regue. Úmida, espere.",
+      "pagina": 6,
+      "trecho": "Seco = regue. Úmido = espere.",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 6"
+    },
+    {
+      "texto": "A salsinha perdoa os erros de quem está começando.",
+      "pagina": 6,
+      "trecho": "Perdoa seus erros de iniciante",
+      "fonte": "Horta na Varanda: Tenha Temperos Frescos, p. 6"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "fontes": [
+    "Horta na Varanda: Tenha Temperos Frescos, p. 4",
+    "Horta na Varanda: Tenha Temperos Frescos, p. 16",
+    "Horta na Varanda: Tenha Temperos Frescos, p. 6"
+  ],
+  "materia": {
+    "slug": "salsinha-horta-na-varanda-sem-medo-de-comecar",
+    "titulo": "Salsinha: comece sua horta na varanda sem medo",
+    "descricao": "Pouco espaço, pouco tempo e pouco dinheiro não impedem ninguém de ter horta. Veja três mitos derrubados e como começar com salsinha no apartamento hoje.",
+    "introducao": "Se você já olhou para a varanda e pensou que horta não é coisa para apartamento, respire. Muita gente desiste antes de plantar a primeira muda, e quase sempre por causa de três ideias que parecem verdade e não são. Neste texto, a gente conversa sobre esses mitos e sobre os primeiros passos para ter temperos fresquinhos por perto, usando a salsinha como exemplo. Tudo com base no ebook Horta na Varanda, do André, sem termo difícil e sem culpa. Quem já viu planta secar sabe como isso pesa, e é por isso que vale ir devagar, um gesto de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Mito 1: preciso de muito espaço",
+        "paragrafos": [
+          "É a primeira desculpa que a gente dá, e é a mais fácil de derrubar. Um vaso de salsinha saudável precisa de apenas 15 centímetros de diâmetro. Isso é pouco mais que um prato fundo. Se você tem lugar para um prato na varanda, tem lugar para temperos.",
+          "Então não precisa de quintal, nem de jardim, nem de uma varanda enorme. Um cantinho de peitoril ou um pedaço de grade já podem receber o primeiro vaso. O espaço que você tem é o espaço certo para começar."
+        ],
+        "fatosUsados": [
+          0
+        ]
+      },
+      {
+        "titulo": "Mito 2: dá muito trabalho",
+        "paragrafos": [
+          "Outro medo comum é achar que horta toma o dia inteiro. O livro explica que temperos são plantas rústicas. Ou seja, elas aguentam bem a rotina de quem não tem tempo sobrando. Cinco minutos por dia, o tempo do seu café, é tudo que a horta pede.",
+          "Vale pensar nisso como um pequeno ritual. Você toma o café, olha a plantinha, sente a terra e segue o dia. Não é uma tarefa a mais na lista. É uma pausa boa no meio da correria."
+        ],
+        "fatosUsados": [
+          1
+        ]
+      },
+      {
+        "titulo": "Mito 3: vai ficar caro",
+        "paragrafos": [
+          "Pense em quanto você gasta comprando tempero toda semana. O ebook faz exatamente essa pergunta e lembra que um vasinho que dá folhas por meses custa muito menos. A conta pode ser feita com calma, do seu jeito.",
+          "O livro não passa valores, então a gente também não vai chutar números. O que dá para dizer é que a lógica é simples: uma planta que continua dando folha por meses rende mais do que o maço comprado de novo toda semana."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "Como começar sem errar o básico",
+        "paragrafos": [
+          "Com os mitos de lado, vamos ao primeiro passo. O vaso precisa ter furos embaixo. O ebook é direto: sem furo, a raiz apodrece. Se você vai reaproveitar uma lata ou um pote, o furo no fundo não pode ficar de fora.",
+          "Outro passo que ajuda muito é começar com mudas já formadas. Semente pede paciência, e essa espera pode desanimar quem está começando. Com a muda pronta, você já vê a planta viva desde o primeiro dia e ganha confiança para seguir.",
+          "Na hora de regar a salsinha, o livro indica o teste do dedo. Enfie o dedo na terra. Se a terra estiver seca, regue. Se estiver úmida, espere. Não existe número de regas por semana no livro, então deixe a própria terra dizer a hora certa.",
+          "E se algo sair torto no começo, não se cobre. O ebook diz que a salsinha perdoa os erros de iniciante, e isso vale como lembrete: ela é uma boa primeira companheira para quem tem medo de errar."
+        ],
+        "fatosUsados": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quanto espaço eu preciso para ter salsinha?",
+        "resposta": "Um vaso de salsinha saudável precisa de apenas 15 cm de diâmetro, segundo o livro. Se cabe um prato na varanda, cabe o vaso."
+      },
+      {
+        "pergunta": "Posso começar pela semente?",
+        "resposta": "O livro recomenda começar com mudas já formadas. A semente pede paciência e pode desanimar no início, então deixe para quando tiver mais experiência."
+      },
+      {
+        "pergunta": "Quantas vezes por semana devo regar a salsinha?",
+        "resposta": "O livro não dá um número fixo. Ele pede o teste do dedo: enfie o dedo na terra, e se estiver seca, regue. Se estiver úmida, espere."
+      }
+    ],
+    "conclusao": "Ter uma horta de temperos é mais simples do que parece. Você não precisa de muito espaço, nem de muito tempo, nem de muito dinheiro. Precisa de um vaso com furo, uma muda pronta e a vontade de olhar a planta com carinho. Se errar, tudo bem, a gente aprende junto. Salve este texto para quando a dúvida voltar e conte para quem também tem medo de começar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

@@ -1,0 +1,205 @@
+{
+  "dia": "2026-12-13",
+  "palavra": "LUZ",
+  "especie": "Epipremnum aureum",
+  "nome": "Jiboia",
+  "tema": "luz",
+  "serie": "Você sabia?",
+  "gancho": "Antes de culpar a sua mão, descubra que tipo de luz a sua varanda tem.",
+  "resumo": "A luz é a comida da planta. Três tipos de varanda, um teste simples e como a jiboia avisa quando a luz está errada.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Luz",
+      "linha1": "Não é a sua mão",
+      "linha2": "que mata a planta,",
+      "linha3": "é a",
+      "destaque": "luz errada"
+    },
+    {
+      "tarja": "Você sabia?",
+      "linha1": "A luz é a",
+      "linha2": "comida da",
+      "destaque": "planta",
+      "texto": "A água é a bebida. Se a luz vem de menos ou demais, a planta passa fome ou sofre.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro comum",
+      "linha1": "Planta no canto",
+      "linha2": "só porque",
+      "destaque": "combina",
+      "texto": "Colocar no canto escuro uma planta que ama deserto só porque combina com o sofá.",
+      "nota": "Quase todo mundo começa assim."
+    },
+    {
+      "tarja": "Três luzes",
+      "linha1": "Sua varanda",
+      "linha2": "tem um destes",
+      "destaque": "3 tipos",
+      "texto": "Sol pleno, meia-sombra ou sombra iluminada. Saber qual é a sua evita muita compra errada.",
+      "nota": "Vamos descobrir juntos."
+    },
+    {
+      "linha1": "Sol pleno ou",
+      "linha2": "meia-sombra?",
+      "destaque": "veja as horas",
+      "texto": "Sol direto por pelo menos 6 horas é sol pleno. Luz que aquece sem esturricar é meia-sombra.",
+      "dica": "Sombra iluminada: dá para ler sem acender a lâmpada, mas o sol nunca encosta."
+    },
+    {
+      "linha1": "A jiboia gosta",
+      "linha2": "de sol fraco da",
+      "destaque": "manhã",
+      "texto": "Ou de claridade forte. Ela se adapta muito bem a esses lugares.",
+      "dica": "Observe as folhas e ajuste o lugar do vaso aos poucos."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Folhas pálidas",
+      "linha2": "ou muito",
+      "destaque": "escuras",
+      "texto": "Muito pálidas, pode ser luz demais: recue o vaso. Escuras e espaçadas, precisa de mais luz.",
+      "nota": "A planta fala pelas folhas."
+    },
+    {
+      "texto": "Olhe a luz da sua varanda com calma e a planta certa vai aparecer. Salve este post.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "A luz é a comida da planta e a água é a bebida. Luz demais ou de menos faz a planta passar fome ou sofrer.",
+      "pagina": 2,
+      "trecho": "A luz é a comida delas. A água é a bebida.",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 2"
+    },
+    {
+      "texto": "O problema quase sempre é colocar uma planta que ama deserto em um canto escuro só porque combina com o sofá.",
+      "pagina": 2,
+      "trecho": "num canto escuro da sala só porque",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 2"
+    },
+    {
+      "texto": "Existem três tipos de varanda: sol pleno, meia-sombra e sombra iluminada.",
+      "pagina": 3,
+      "trecho": "existem basicamente três tipos de varanda",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 3"
+    },
+    {
+      "texto": "Sol pleno é sol direto por pelo menos 6 horas por dia, geralmente entre 10h e 16h.",
+      "pagina": 3,
+      "trecho": "por pelo menos 6 horas por dia (geralmente entre 10h e 16h)",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 3"
+    },
+    {
+      "texto": "Meia-sombra é a luz brilhante que aquece, mas não esturrica. A maioria das plantas gosta desse equilíbrio.",
+      "pagina": 3,
+      "trecho": "A luz é brilhante, aquece, mas não esturrica",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 3"
+    },
+    {
+      "texto": "Sombra iluminada é a varanda clarinha onde dá para ler sem acender a lâmpada, mas o sol nunca encosta na planta.",
+      "pagina": 3,
+      "trecho": "dá para ler um livro tranquilamente sem acender a lâmpada",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 3"
+    },
+    {
+      "texto": "A jiboia gosta de sol fraco da manhã ou de claridade forte, e se adapta muito bem.",
+      "pagina": 6,
+      "trecho": "Sol fraco da manhã ou claridade forte. Ela se adapta muito bem",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 6"
+    },
+    {
+      "texto": "Folhas muito pálidas ou que perdem as manchas claras podem indicar luz demais. Recue um pouco o vaso.",
+      "pagina": 6,
+      "trecho": "pode ser luz demais. Recue um pouco o vaso",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 6"
+    },
+    {
+      "texto": "Folhas muito escuras e espaçadas mostram que a jiboia precisa de mais luz.",
+      "pagina": 6,
+      "trecho": "Se ficarem muito escuras e espaçadas, precisa de mais luz",
+      "fonte": "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 6"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fontes": [
+    "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 2",
+    "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 3",
+    "Guia de Luz: Sol, Sombra ou Meia-Sombra?, p. 6"
+  ],
+  "materia": {
+    "slug": "jiboia-como-descobrir-a-luz-da-sua-varanda",
+    "titulo": "Jiboia: como descobrir a luz da sua varanda",
+    "descricao": "Antes de culpar a sua mão, descubra a luz da varanda. Veja os três tipos de luz, o mini teste simples da roupa molhada e como a jiboia mostra se está bem.",
+    "introducao": "Se você já perdeu uma planta, respire fundo. Muitas vezes o problema não foi a sua mão, foi a luz do lugar onde ela estava. A luz é a comida da planta, e a gente raramente para para olhar o que a varanda realmente oferece. Neste texto, a gente conversa sobre os três tipos de luz de uma varanda, um teste simples para descobrir o seu e os sinais que a jiboia dá quando a luz não está boa. Tudo com base nos ebooks do André, sem termo difícil e sem culpa. Vá com calma, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "A luz é a comida da sua planta",
+        "paragrafos": [
+          "Planta não é enfeite parado, como uma almofada ou um quadro. É um ser vivo, e a luz é o que serve de comida para ela. A água é a bebida. Quando a luz vem de menos ou demais, a planta passa fome ou sofre, e a gente acha que foi falta de jeito.",
+          "O erro mais comum é escolher a planta pela beleza e não pelo lugar. O livro dá um exemplo: colocar em um canto escuro da sala uma planta que ama deserto, só porque ela combina com o sofá. A planta não tem culpa, e você também não."
+        ],
+        "fatosUsados": [
+          0,
+          1
+        ]
+      },
+      {
+        "titulo": "Os três tipos de luz de uma varanda",
+        "paragrafos": [
+          "O André explica que existem basicamente três tipos de varanda. A primeira é a de sol pleno: aquela que recebe sol direto por pelo menos 6 horas por dia, geralmente entre 10h e 16h. É o sol forte, que pede planta guerreira.",
+          "A segunda é a meia-sombra. Aqui a luz é brilhante, aquece, mas não esturrica. O livro diz que a maioria das plantas gosta desse equilíbrio.",
+          "A terceira é a sombra iluminada. É a varanda clarinha, onde dá para ler um livro sem acender a lâmpada, mas o sol nunca encosta direto na planta. Saber qual é a sua é o primeiro passo para acertar na compra."
+        ],
+        "fatosUsados": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "titulo": "Como a jiboia mostra se a luz está certa",
+        "paragrafos": [
+          "A jiboia é uma das plantas mais queridas para quem está começando. Segundo o livro, ela gosta de sol fraco da manhã ou de claridade forte, e se adapta muito bem. Mas ela também avisa quando algo não está certo.",
+          "Se as folhas ficarem muito pálidas ou perderem as manchas claras, pode ser luz demais. Nesse caso, recue um pouco o vaso. Se as folhas ficarem muito escuras e com espaço entre elas, a jiboia está pedindo mais luz. Observar as folhas é como ouvir a planta falar, e isso você consegue fazer todos os dias, sem pressa."
+        ],
+        "fatosUsados": [
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Como saber que tipo de luz tem a minha varanda?",
+        "resposta": "Observe se o sol bate direto por muitas horas, se ele aparece só um pouquinho ou se nunca encosta na planta. O livro traz um mini teste para você marcar a opção que combina com a sua rotina."
+      },
+      {
+        "pergunta": "Quantas horas de luz a jiboia precisa?",
+        "resposta": "O livro não dá um número de horas para a jiboia. Ele diz que ela gosta de sol fraco da manhã ou de claridade forte. Observe as folhas e ajuste o lugar do vaso."
+      },
+      {
+        "pergunta": "O que faço se a jiboia ficar com folhas pálidas?",
+        "resposta": "O livro diz que pode ser luz demais. Recue um pouco o vaso e observe como ela reage nos dias seguintes."
+      }
+    ],
+    "conclusao": "Descobrir a luz da varanda é um gesto simples que muda tudo. Observe com calma, escolha a planta certa para o lugar e deixe a jiboia mostrar pelas folhas se está feliz. Errar faz parte, e você não é um assassino de plantas. Salve este texto para a próxima vez que a dúvida bater. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

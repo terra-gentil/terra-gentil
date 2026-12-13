@@ -1,0 +1,213 @@
+{
+  "dia": "2026-12-14",
+  "palavra": "PET",
+  "especie": "Nephrolepis exaltata",
+  "nome": "Samambaia",
+  "tema": null,
+  "serie": "5 cuidados",
+  "gancho": "Samambaia sem medo: 5 cuidados simples para ela ficar verde e volumosa.",
+  "resumo": "Cinco cuidados da samambaia: luz de meia-sombra, ar sem frio, terra com drenagem, o canto úmido certo e a rega sem encharcar.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Samambaia",
+      "linha1": "Samambaia sem",
+      "linha2": "medo: 5 cuidados",
+      "linha3": "para ela ficar",
+      "destaque": "volumosa"
+    },
+    {
+      "tarja": "Cuidado 1",
+      "linha1": "Luz de",
+      "linha2": "meia-sombra,",
+      "destaque": "sem sol forte",
+      "texto": "Ela se adapta bem à meia-sombra. O sol direto pode queimar as folhas delicadas.",
+      "nota": "Um canto protegido resolve."
+    },
+    {
+      "tarja": "Cuidado 2",
+      "linha1": "Ar sem frio,",
+      "linha2": "entre 18°C e",
+      "destaque": "24°C",
+      "texto": "Ela prefere essa faixa de temperatura e fica longe de correntes de ar frias.",
+      "nota": "Olhe por onde o vento passa."
+    },
+    {
+      "tarja": "Cuidado 3",
+      "linha1": "Terra rica e",
+      "linha2": "com boa",
+      "destaque": "drenagem",
+      "texto": "Use um substrato rico em matéria orgânica e com boa drenagem para o vaso.",
+      "nota": "É isso que importa na terra."
+    },
+    {
+      "linha1": "Escolha um",
+      "linha2": "canto com",
+      "destaque": "umidade",
+      "texto": "Banheiro e cozinha (longe do fogão) aproveitam a umidade natural. Varanda coberta também serve.",
+      "dica": "Na varanda, escolha um lugar protegido do sol direto e com boa ventilação."
+    },
+    {
+      "linha1": "Terra úmida,",
+      "linha2": "mas nunca",
+      "destaque": "encharcada",
+      "texto": "Mantenha a terra sempre úmida e pulverize as folhas regularmente para aumentar a umidade.",
+      "dica": "O livro não dá número de regas. Observe a sua planta e vá com calma."
+    },
+    {
+      "tarja": "Calma",
+      "linha1": "Esqueci de",
+      "linha2": "cuidar, e",
+      "destaque": "agora?",
+      "texto": "Respire. Ela perdoa esquecimentos e momentos de distração, porque é naturalmente resistente.",
+      "nota": "Um deslize não é o fim."
+    },
+    {
+      "texto": "Cuide com calma e ela devolve em folhas verdes. Salve este post para a próxima rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "A samambaia se adapta bem à meia-sombra. O sol direto pode queimar as folhas delicadas dela.",
+      "pagina": 9,
+      "trecho": "Adapta-se bem a meia-sombra. Evite sol direto que pode queimar suas folhas delicadas.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "Ela prefere ambientes entre 18°C e 24°C, longe de correntes de ar frias.",
+      "pagina": 9,
+      "trecho": "Prefere ambientes entre 18°C e 24°C, longe de correntes de ar frias.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "A terra ideal é um substrato rico em matéria orgânica e com boa drenagem.",
+      "pagina": 9,
+      "trecho": "Utilize substrato rico em matéria orgânica e com boa drenagem.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "Banheiro e cozinha (longe do fogão) são bons cantos, porque aproveitam a umidade natural do ambiente.",
+      "pagina": 9,
+      "trecho": "Banheiros: aproveitam naturalmente a umidade do ambiente. Cozinha: longe do fogão, mas aproveitando a umidade natural.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "Varanda coberta também serve: protegida do sol direto e com boa ventilação.",
+      "pagina": 9,
+      "trecho": "Varandas cobertas: protegidas do sol direto mas com boa ventilação.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "Mantenha a terra sempre úmida, mas nunca encharcada.",
+      "pagina": 9,
+      "trecho": "Mantenha o solo sempre úmido, mas nunca encharcado.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "Pulverizar as folhas regularmente ajuda a aumentar a umidade ao redor da samambaia.",
+      "pagina": 9,
+      "trecho": "Pulverize as folhas regularmente para aumentar a umidade.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    },
+    {
+      "texto": "A samambaia perdoa esquecimentos e momentos de distração, porque é naturalmente resistente.",
+      "pagina": 9,
+      "trecho": "Ela perdoa seus esquecimentos e momentos de distração, sendo naturalmente resistente.",
+      "fonte": "Pets e Plantas: Guia de Segurança, p. 9"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fontes": [
+    "Pets e Plantas: Guia de Segurança, p. 9"
+  ],
+  "materia": {
+    "slug": "samambaia-5-cuidados-para-ela-ficar-verde-e-volumosa",
+    "titulo": "Samambaia: 5 cuidados para ficar volumosa",
+    "descricao": "Samambaia sem medo: veja onde colocar, que luz dar, qual é a terra certa e como regar sem encharcar, com base no ebook do André. Sem culpa e sem complicação.",
+    "introducao": "Se você já deixou uma samambaia perder as folhas e ficou com aquele aperto no peito, respire. Isso acontece com muita gente, e quase sempre tem conserto. A samambaia é uma planta de folhas delicadas e volumosas, que traz frescor para a casa. Neste texto, a gente conversa sobre cinco cuidados simples: a luz, a temperatura, a terra, o canto da casa e a rega. Tudo com base no ebook do André, sem receita complicada e sem culpa. Vá com calma, um passo de cada vez, e a sua samambaia agradece.",
+    "secoes": [
+      {
+        "titulo": "Que luz a samambaia gosta de receber?",
+        "paragrafos": [
+          "A samambaia se adapta bem à meia-sombra. Isso é uma boa notícia para quem mora em casa com pouca luz direta, porque ela não precisa de uma janela ensolarada para ficar bonita.",
+          "O que merece atenção é o sol direto. As folhas dela são delicadas, e o sol forte pode queimá-las. Por isso, se a sua samambaia está num lugar onde o sol bate em cheio, vale mudar o vaso de lugar para um canto mais protegido. É um gesto pequeno, e muitas vezes já resolve."
+        ],
+        "fatosUsados": [
+          0
+        ]
+      },
+      {
+        "titulo": "Qual é a temperatura certa, e o que fazer com o vento?",
+        "paragrafos": [
+          "Segundo o livro, a samambaia prefere ambientes entre 18°C e 24°C. É uma faixa agradável, parecida com a de uma casa confortável para a gente também.",
+          "Outro ponto importante é ficar longe de correntes de ar frias. Então, antes de escolher o lugar, preste atenção por onde o vento passa. Perto de uma janela que fica aberta o tempo todo, ou de uma porta onde o ar corre, talvez não seja o melhor canto."
+        ],
+        "fatosUsados": [
+          1
+        ]
+      },
+      {
+        "titulo": "Que terra usar no vaso da samambaia?",
+        "paragrafos": [
+          "O ebook pede um substrato rico em matéria orgânica e com boa drenagem. Ou seja, uma terra com bastante alimento natural e que não fique empapada.",
+          "O livro não indica uma marca nem uma receita de mistura, então não vale inventar. Se você tiver dúvida na hora de comprar, leve a ideia na cabeça: rica em matéria orgânica e com boa drenagem. É isso que importa."
+        ],
+        "fatosUsados": [
+          2
+        ]
+      },
+      {
+        "titulo": "Em que canto da casa ela fica melhor?",
+        "paragrafos": [
+          "A samambaia gosta de umidade, e alguns cantos da casa já têm isso de graça. O banheiro aproveita naturalmente a umidade do ambiente. Na cozinha, também, desde que fique longe do fogão.",
+          "Outra opção é a varanda coberta. Lá ela fica protegida do sol direto e ainda tem boa ventilação. Escolha o canto que combina com a sua casa e com a sua rotina, e deixe a planta se acostumar com ele."
+        ],
+        "fatosUsados": [
+          3,
+          4
+        ]
+      },
+      {
+        "titulo": "Como regar a samambaia sem errar a mão?",
+        "paragrafos": [
+          "A regra do livro cabe numa frase: mantenha a terra sempre úmida, mas nunca encharcada. Nem seca demais, nem com água sobrando. Para quem tem medo de errar, esse é o equilíbrio a buscar.",
+          "O ebook também sugere pulverizar as folhas regularmente, para aumentar a umidade. O livro não diz quantas vezes, então vá com bom senso e observe a sua planta.",
+          "E uma notícia que acalma: a samambaia perdoa esquecimentos e momentos de distração, porque é naturalmente resistente. Um deslize não é o fim do mundo."
+        ],
+        "fatosUsados": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Samambaia pode ficar no sol?",
+        "resposta": "O livro recomenda meia-sombra e pede para evitar o sol direto, que pode queimar as folhas delicadas. Uma varanda coberta, protegida do sol direto e com boa ventilação, é uma boa opção."
+      },
+      {
+        "pergunta": "Quantas vezes por semana devo regar a samambaia?",
+        "resposta": "O livro não dá um número. Ele pede para manter a terra sempre úmida, mas nunca encharcada, e para pulverizar as folhas regularmente. Observe a terra e ajuste com calma."
+      },
+      {
+        "pergunta": "Posso deixar a samambaia no banheiro?",
+        "resposta": "Pode. O banheiro aproveita naturalmente a umidade do ambiente, e isso combina com a samambaia. Só fique de olho na luz e evite o sol direto."
+      }
+    ],
+    "conclusao": "Cuidar de uma samambaia é mais simples do que parece. Meia-sombra, ar sem frio, terra com boa drenagem, um canto úmido e uma rega sem encharcar. Se algum dia você esquecer, lembre que ela perdoa. Salve este texto para a próxima vez que a dúvida bater e compartilhe com quem ama planta e tem medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}

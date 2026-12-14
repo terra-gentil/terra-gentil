@@ -1,0 +1,227 @@
+{
+  "dia": "2026-12-15",
+  "palavra": "SUCULENTA",
+  "especie": "Echeveria elegans",
+  "nome": "Rosa-de-pedra",
+  "tema": "regar",
+  "serie": "3 erros",
+  "gancho": "O erro que mais mata suculenta: regar todo dia só um pouquinho.",
+  "resumo": "Três erros de rega da suculenta e dois gestos simples: o dedômetro e regar até a água sair pelos furos.",
+  "slides": [
+    {
+      "tarja": "Jardinagem ✺ Rega",
+      "linha1": "O erro que mais",
+      "linha2": "mata suculenta",
+      "linha3": "é regar",
+      "destaque": "todo dia"
+    },
+    {
+      "tarja": "Erro 1",
+      "linha1": "Regar todo dia",
+      "linha2": "só um",
+      "destaque": "pouquinho",
+      "texto": "Molhar só a superfície engana. A água não chega na raiz profunda e a terra nunca descansa.",
+      "nota": "Calma, não é culpa sua."
+    },
+    {
+      "tarja": "Erro 2",
+      "linha1": "Vaso sem",
+      "linha2": "furo, o",
+      "destaque": "piscinão",
+      "texto": "A água fica parada no fundo, a raiz apodrece e a planta morre. O furo embaixo é a regra de ouro.",
+      "nota": "Um gesto pequeno resolve."
+    },
+    {
+      "tarja": "Erro 3",
+      "linha1": "Borrifar as",
+      "linha2": "folhas todo dia",
+      "destaque": "não ajuda",
+      "texto": "A água acumula no meio das folhas e cria fungos. Molhe a terra, não a cabeça da planta.",
+      "nota": "Quase todo mundo começa assim."
+    },
+    {
+      "linha1": "Enfie o dedo",
+      "linha2": "na terra, é o",
+      "destaque": "dedômetro",
+      "texto": "Saiu sujo de terra úmida? Não regue. Saiu seco e limpo? Pode regar.",
+      "dica": "Planta não tem calendário. Quem manda na hora de regar é a terra."
+    },
+    {
+      "linha1": "Hora de regar?",
+      "linha2": "Regue até sair",
+      "destaque": "por baixo",
+      "texto": "Regue bastante, até a água sair pelos furos, e só repita quando a terra secar.",
+      "dica": "Na dúvida, não regue hoje. Espere amanhã."
+    },
+    {
+      "tarja": "Sinal",
+      "linha1": "Folha mole e",
+      "linha2": "transparente",
+      "destaque": "S.O.S.",
+      "texto": "É excesso de água. Pare de regar e deixe a terra secar antes da próxima rega.",
+      "nota": "Salvar suculenta seca é mais fácil."
+    },
+    {
+      "texto": "Cuide com calma e ela devolve em folhas gordinhas. Salve este post para a próxima rega.",
+      "tarja": "Para levar",
+      "linha1": "Gentileza",
+      "destaque": "gera",
+      "linha2": "gentileza"
+    }
+  ],
+  "fatos": [
+    {
+      "texto": "Regar todo dia só um pouquinho é fatal: molha só a superfície e não chega à raiz profunda.",
+      "pagina": 7,
+      "trecho": "Molhar só a superfície engana você e não hidrata a raiz profunda",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 7"
+    },
+    {
+      "texto": "A correção é regar bastante, até a água sair pelos furos, mas poucas vezes, só quando a terra secar.",
+      "pagina": 7,
+      "trecho": "Regue bastante, até a água sair pelos furos, mas faça isso poucas vezes",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 7"
+    },
+    {
+      "texto": "Vaso sem furo vira piscina no fundo: a água fica parada, a raiz apodrece e a planta morre.",
+      "pagina": 4,
+      "trecho": "Sem furo, a água vira uma piscina lá no fundo, as raízes apodrecem e a planta morre",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 4"
+    },
+    {
+      "texto": "Cachepot só esconde o vaso de plástico com furo. Para regar, tire o vaso de dentro, regue na pia, deixe escorrer e devolva.",
+      "pagina": 7,
+      "trecho": "Na hora de regar, tire o vaso de plástico de dentro, regue na pia, deixe escorrer e devolva para o cachepot",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 7"
+    },
+    {
+      "texto": "Dedômetro: enfie o dedo na terra. Saiu sujo de terra úmida, não regue.",
+      "pagina": 6,
+      "trecho": "Saiu sujo de terra úmida? NÃO REGUE",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 6"
+    },
+    {
+      "texto": "Planta não tem calendário: o clima muda de semana para semana, então esqueça o dia fixo de regar.",
+      "pagina": 6,
+      "trecho": "Planta não tem calendário. O clima muda",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 6"
+    },
+    {
+      "texto": "É mais fácil salvar suculenta seca, dando água, do que uma que apodreceu por dentro. Na dúvida, espere até amanhã.",
+      "pagina": 6,
+      "trecho": "Na dúvida, não regue hoje. Espere amanhã.",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 6"
+    },
+    {
+      "texto": "Borrifar as folhas é ruim para suculenta: a água acumula no meio das folhas e cria fungos. Molhe a terra.",
+      "pagina": 7,
+      "trecho": "A água acumula no meio das folhas e cria fungos",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 7"
+    },
+    {
+      "texto": "Folhas moles, amareladas e transparentes são sinal de excesso de água. Pare de regar.",
+      "pagina": 6,
+      "trecho": "Folhas moles, amareladas e transparentes: S.O.S! Excesso de água.",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 6"
+    },
+    {
+      "texto": "No verão, geralmente uma vez por semana basta.",
+      "pagina": 6,
+      "trecho": "No Verão: Geralmente, uma vez por semana basta.",
+      "fonte": "Suculentas: O Guia para Não Matar Afogada, p. 6"
+    }
+  ],
+  "fatosUsados": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "fontes": [
+    "Suculentas: O Guia para Não Matar Afogada, p. 7",
+    "Suculentas: O Guia para Não Matar Afogada, p. 4",
+    "Suculentas: O Guia para Não Matar Afogada, p. 6"
+  ],
+  "materia": {
+    "slug": "suculenta-como-regar-sem-apodrecer",
+    "titulo": "Suculenta: como regar sem apodrecer",
+    "descricao": "Regar todo dia só um pouquinho é o erro que mais mata suculenta. Veja o jeito certo de regar, o dedômetro e os sinais de excesso de água, tudo sem culpa.",
+    "introducao": "Se a sua suculenta apodreceu, respire fundo. A culpa não é sua, e a falta de dedo verde não existe. Quase sempre o que faltou foi uma explicação simples. Neste texto, a gente conversa sobre os erros de rega mais comuns, o jeito calmo de acertar e o que fazer quando bater a dúvida. Tudo com base no ebook de suculentas do André, sem palavra difícil e sem cobrança. Quem já perdeu planta sabe como dói, e é por isso que vale ir com calma, um passo de cada vez.",
+    "secoes": [
+      {
+        "titulo": "Por que regar todo dia só um pouquinho faz mal",
+        "paragrafos": [
+          "Parece o cuidado mais gentil do mundo: um golinho de água todo dia, para a planta nunca passar sede. Só que o livro é direto: isso é fatal. Molhar só a superfície engana você, porque a terra de cima fica úmida e dá a impressão de que está tudo certo, mas a água não chega à raiz profunda.",
+          "A correção é simples. Regue bastante, até a água sair pelos furos do vaso, mas faça isso poucas vezes, só quando a terra secar. Em vez de muitos goles, um bom banho de vez em quando. Assim a água alcança a raiz e a terra tem tempo de descansar."
+        ],
+        "fatosUsados": [
+          0,
+          1
+        ]
+      },
+      {
+        "titulo": "Vaso sem furo: o piscinão da suculenta",
+        "paragrafos": [
+          "O livro compara com tomar banho de roupa num chuveiro sem ralo: a água fica parada e você adoece. Com a planta é igual. Sem furo, a água vira uma piscina lá no fundo, as raízes apodrecem e a planta morre. Por isso o furo embaixo é a regra de ouro.",
+          "E aquele cachepot lindo, sem furo? Ele serve só para esconder o vaso de plástico que tem furo. Na hora de regar, tire o vaso de plástico de dentro, regue na pia, deixe escorrer e devolva. Dá um pouquinho de trabalho, mas é o jeito certo de regar."
+        ],
+        "fatosUsados": [
+          2,
+          3
+        ]
+      },
+      {
+        "titulo": "Como saber a hora de regar: o dedômetro",
+        "paragrafos": [
+          "Muita gente rega sempre no mesmo dia da semana. Só que planta não tem calendário. O clima muda, e tem semana quente e seca, tem semana úmida e fria. Quem manda na hora de regar é a terra, não o relógio.",
+          "Para saber, enfie o dedo na terra, ou um palito de churrasco. Saiu sujo de terra úmida? Não regue. Vá fazer outra coisa. Saiu seco e limpo? Aí sim, pode regar. É um teste rápido, e com o tempo você aprende o ritmo da sua planta."
+        ],
+        "fatosUsados": [
+          4,
+          5
+        ]
+      },
+      {
+        "titulo": "Borrifar as folhas ajuda?",
+        "paragrafos": [
+          "Muita gente acha chique borrifar água nas folhas. Para suculentas, o livro diz que isso é ruim: a água acumula no meio das folhas e cria fungos. O caminho é molhar a terra, não a cabeça da planta.",
+          "Um regador de bico fino ou uma garrafinha ajudam a levar a água direto para a terra. Assim a rega fica mais calma e mais certeira."
+        ],
+        "fatosUsados": [
+          7
+        ]
+      },
+      {
+        "titulo": "Sinais de excesso de água e o que fazer na dúvida",
+        "paragrafos": [
+          "Fique de olho nas folhas. Quando elas ficam moles, amareladas e transparentes, é sinal de excesso de água. O livro pede para parar de regar na hora.",
+          "E se bater a dúvida, lembre que é muito mais fácil salvar uma suculenta seca, dando água, do que uma que apodreceu por dentro. Na dúvida, não regue hoje. Espere até amanhã. Você não precisa acertar tudo de primeira, só ir com calma."
+        ],
+        "fatosUsados": [
+          6,
+          8
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "pergunta": "Quantas vezes por semana devo regar a suculenta?",
+        "resposta": "O livro diz que, no verão, geralmente uma vez por semana basta. Mas ele também lembra que planta não tem calendário, então use o dedômetro e regue só quando a terra estiver seca."
+      },
+      {
+        "pergunta": "Posso deixar a suculenta no cachepot?",
+        "resposta": "O cachepot só esconde o vaso de plástico que tem furo. Na hora de regar, tire o vaso de dentro, regue na pia, deixe escorrer e devolva."
+      },
+      {
+        "pergunta": "Como sei que reguei demais?",
+        "resposta": "Folhas moles, amareladas e transparentes são sinal de excesso de água. Pare de regar e espere a terra secar."
+      }
+    ],
+    "conclusao": "Regar a suculenta bem é menos sobre quantidade de carinho e mais sobre o momento certo. Faça o teste do dedo, regue até a água sair pelos furos e espere a terra secar de novo. Na dúvida, espere até amanhã. A planta agradece, e você ganha tranquilidade. Salve este texto para a próxima vez que a dúvida bater e conte para quem também tem medo de errar. Gentileza gera gentileza."
+  },
+  "fonteNoticia": null
+}
